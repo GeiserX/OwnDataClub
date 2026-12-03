@@ -86,6 +86,13 @@ for d in sorted((ROOT / 'projects').iterdir()):
     if d.is_dir() and d.name not in slugs:
         problems.append(f'projects/{d.name}/ has no entry in assets/js/projects.js')
 
+# Visitors without JavaScript get a static list of the projects; keep it in step with the list.
+for page, prefix in (('index.html', 'projects/'), ('projects/index.html', '')):
+    m = re.search(r'<noscript>(.*?)</noscript>', (ROOT / page).read_text(), re.S)
+    listed = re.findall(r'href="' + re.escape(prefix) + r'([a-z0-9-]+)/"', m.group(1) if m else '')
+    if sorted(listed) != sorted(slugs):
+        problems.append(f'{page}: the <noscript> project list does not match assets/js/projects.js')
+
 for p in problems:
     print(p)
 print(f'{len(list(pages()))} pages, {len(slugs)} projects, {len(problems)} problems')

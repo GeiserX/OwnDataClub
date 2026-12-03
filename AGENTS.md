@@ -4,11 +4,10 @@ The website of owndata.club: plain HTML, CSS and a little JavaScript, served by 
 
 ## Layout
 
-- `index.html`: the temporary home page. It sends visitors to `options/` until a home page direction is picked.
-- `options/a/` to `options/d/`: four home page directions. `options/index.html` compares them, with screenshots in `options/shots/`.
+- `index.html`: the home page, a filterable grid of every project.
 - `about/`: the about page.
 - `projects/`: the project index, and one folder per project built from `templates/project.html`.
-- `assets/js/projects.js`: the one list of projects. Every home page option and the project index read it.
+- `assets/js/projects.js`: the one list of projects. The home page and the project index read it.
 - `assets/css/base.css`: fonts, colours, the shared header and footer, and the product and about page styles.
 - `assets/brand/`, `assets/fonts/`, `assets/img/projects/`: logos, self-hosted fonts and project screenshots.
 

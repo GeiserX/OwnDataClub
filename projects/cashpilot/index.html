@@ -36,7 +36,7 @@
       <div class="p-eyebrow">Earnings</div>
       <h1>CashPilot</h1>
       <p class="p-tagline">Every earner, every box, one view.</p>
-      <p class="p-summary">CashPilot is a self-hosted dashboard for the software that earns from your spare bandwidth, compute and disk: bandwidth sharing, DePIN nodes, crypto mining, GPU compute and storage. A worker on each server starts the earners, and CashPilot can fence them off your home network so they reach the internet and nothing else.</p>
+      <p class="p-summary">CashPilot is a self-hosted dashboard for the software that earns from your spare bandwidth, compute and disk: bandwidth sharing, DePIN nodes, crypto mining, GPU compute and storage. A worker on each server starts the earners, and CashPilot can fence the apps it runs off your home network, so they reach the internet and nothing else.</p>
       <div class="btns">
         <a class="btn btn-primary" href="https://github.com/GeiserX/CashPilot">View on GitHub</a>
         <a class="btn" href="https://geiserx.github.io/CashPilot/">Read the docs</a>
@@ -59,8 +59,8 @@
             <li>Starts an earner with one click from the catalog, on x86-64 or ARM: bandwidth sharing, DePIN and storage nodes, and CPU and GPU miners (mining is in beta).</li>
             <li>Shows every box in one fleet view: Docker workers, CashPilot Desktop and Android phones.</li>
             <li>Keeps every balance as history in the currency you pick, and counts a drop as a payout only after you confirm it.</li>
-            <li>Fences earners off your LAN, the host, your tailnet and cloud metadata with its own nftables table, on by default for new installs.</li>
-            <li>Keeps the Docker socket away from the worker, behind a socket proxy that filters every call.</li>
+            <li>Fences the earners it runs off your LAN, the host, your tailnet and cloud metadata with its own nftables table, on by default for new installs.</li>
+            <li>In the shipped Compose files, keeps the Docker socket away from the worker, behind a socket proxy that filters every call.</li>
             <li>Reminds you before money waiting at a provider expires, and exports your income as a CSV for taxes.</li>
             <li>Sends no telemetry and takes no fee of its own.</li>
             <li>Talks to your AI agent through an MCP server, and exports Prometheus metrics.</li>
@@ -69,7 +69,7 @@
 
         <section class="p-section">
           <h2>Run it yourself</h2>
-          <p>Use a Linux, macOS or Windows host (amd64 or arm64) with Docker and the Compose v2 plugin, version 2.23.1 or newer. The install command checks the released Compose file against its published SHA-256 before Docker reads it. Copy it from the <a href="https://github.com/GeiserX/CashPilot#quick-start">quick start</a>, which always names the current release.</p><p>Then open <code>http://localhost:8080</code>. Get the one-time token from <code>docker compose logs cashpilot-ui</code> and enter it to create your owner account. <a href="https://geiserx.github.io/CashPilot/getting-started/">Getting started</a> covers remote access and updates.</p><p class="p-note">Nobody can promise how much you will earn. It depends on your country, your ISP, your hardware and how many services you run. Most sign-up links inside CashPilot are referral links, which is the simplest way to support the project.</p>
+          <p>Use a Linux, macOS or Windows host (amd64 or arm64) with Docker and the Compose v2 plugin, version 2.23.1 or newer. Run the install command in Bash, from a local folder that supports hard links, such as your home folder. On Windows, use your WSL home folder with Docker integration. The command installs into a <code>cashpilot</code> folder and checks the released Compose file against its published SHA-256 before Docker reads it. Copy it from the <a href="https://github.com/GeiserX/CashPilot#quick-start">quick start</a>, which names the release it installs.</p><p>Then open <code>http://localhost:8080</code>. Get the one-time token from <code>cd cashpilot &amp;&amp; docker compose logs cashpilot-ui</code> and enter it to create your owner account. <a href="https://geiserx.github.io/CashPilot/getting-started/">Getting started</a> covers remote access and updates.</p><p class="p-note">Nobody can promise how much you will earn. It depends on your country, your ISP, your hardware and how many services you run. Most sign-up links inside CashPilot are referral links, which is the simplest way to support the project.</p>
         </section>
       </div>
 

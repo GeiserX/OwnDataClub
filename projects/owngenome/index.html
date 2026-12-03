@@ -36,7 +36,7 @@
       <div class="p-eyebrow">Genomics</div>
       <h1>OwnGenome</h1>
       <p class="p-tagline">Whole-genome analysis on your own hardware.</p>
-      <p class="p-summary">OwnGenome takes raw sequencing data (FASTQ, BAM or VCF) from any vendor and produces a full genomic profile. Every step runs locally in Docker containers, each with a hard memory limit and no network.</p>
+      <p class="p-summary">OwnGenome takes raw sequencing data (FASTQ, BAM or VCF) from any vendor and produces a full genomic profile. Every tool runs locally in a Docker container with a hard memory limit and no network. No script uploads your data, and a few steps download public files during a run.</p>
       <div class="btns">
         <a class="btn btn-primary" href="https://github.com/GeiserX/OwnGenome">View on GitHub</a>
         <a class="btn" href="https://geiserx.github.io/OwnGenome/">Read the docs</a>
@@ -67,7 +67,7 @@
 
         <section class="p-section">
           <h2>Run it yourself</h2>
-          <p>You need Docker 20.10 or later, bash 4.4 or later, Java 17 or later and Nextflow. Put your reads under <code>$GENOME_DIR/&lt;sample&gt;/</code>, then:</p><pre class="code"><code>git clone https://github.com/GeiserX/OwnGenome.git &amp;&amp; cd OwnGenome
+          <p>You need Docker 20.10 or later, bash 4.4 or later, Java 17 or later, and the Nextflow release that <code>versions.env</code> pins. A 16 GB machine also needs swap for step 25. Put the reads at <code>$GENOME_DIR/&lt;sample&gt;/fastq/&lt;sample&gt;_R1.fastq.gz</code> and <code>_R2.fastq.gz</code> (a BAM or a VCF works too), then:</p><pre class="code"><code>git clone https://github.com/GeiserX/OwnGenome.git &amp;&amp; cd OwnGenome
 git checkout &quot;$(git tag --list &#x27;v[0-9]*&#x27; --sort=-v:refname | head -n 1)&quot;
 export GENOME_DIR=/path/to/your/data SAMPLE=your_name
 ./scripts/setup.sh $GENOME_DIR

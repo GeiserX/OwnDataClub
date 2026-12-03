@@ -79,7 +79,7 @@ VIEWER_TIMEZONE=Europe/London
 EOF
 mkdir -p data &amp;&amp; sudo chown -R 1000:1000 data
 docker compose run --rm telegram-backup python -m telegram_archive auth
-docker compose up -d</code></pre><p>Then open <code>http://127.0.0.1:8000</code>, sign in with the viewer username and password, and watch the first backup fill the chat list. <a href="https://geiserx.github.io/Telegram-Archive/getting-started/docker/">Run with Docker</a> has every step.</p>
+docker compose up -d</code></pre><p>Replace the sample values with your own. <code>auth</code> asks for the code Telegram sends you, and for your two-step password if you have one. Then open <code>http://127.0.0.1:8000</code>, sign in with the viewer username and password, and watch the first backup fill the chat list. <a href="https://geiserx.github.io/Telegram-Archive/getting-started/docker/">Run with Docker</a> has every step.</p>
         </section>
       </div>
 

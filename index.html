@@ -29,7 +29,7 @@
   .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 22px; }
   .chip { font: 500 14px var(--display); padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--mute); cursor: pointer; }
   .chip[aria-pressed="true"] { background: var(--paper); color: var(--ink); border-color: var(--paper); }
-  .chip:hover { color: var(--paper); }
+  .chip:not([aria-pressed="true"]):hover { color: var(--paper); }
   .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
   .card { display: flex; flex-direction: column; background: var(--ink-2); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; transition: transform .2s ease, border-color .2s ease; }
   .card[hidden] { display: none; }
@@ -98,7 +98,7 @@
   <section id="projects" aria-label="Projects">
     <div class="filters" id="filters" role="group" aria-label="Filter by where it runs"></div>
     <div class="grid" id="grid"></div>
-    <noscript><p><a href="projects/">See every project</a></p></noscript>
+    <noscript><ul><li><a href="projects/owngenome/">OwnGenome</a></li><li><a href="projects/ownhealth/">OwnHealth</a></li><li><a href="projects/telegram-archive/">Telegram Archive</a></li><li><a href="projects/cashpilot/">CashPilot</a></li><li><a href="projects/declarenta/">DeclaRenta</a></li><li><a href="projects/pumperly/">Pumperly</a></li><li><a href="projects/vpn-bypass/">VPN Bypass</a></li><li><a href="projects/lynxprompt/">LynxPrompt</a></li><li><a href="projects/akou/">akou</a></li></ul></noscript>
   </section>
 
   <section class="why">

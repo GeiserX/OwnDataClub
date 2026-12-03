@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | OwnDataClub</title>
+<meta name="description" content="Every OwnDataClub project: self-hosted software for your health, genome, chats, money and more.">
+<meta name="theme-color" content="#0d1110">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projects | OwnDataClub">
+<meta property="og:description" content="Every OwnDataClub project: self-hosted software for your health, genome, chats, money and more.">
+<meta property="og:image" content="https://owndata.club/assets/brand/og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@OwnDataClub">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/css/base.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="club-header">
+  <div class="wrap">
+    <a class="club-logo" href="../"><img src="../assets/brand/logo.svg" alt="OwnDataClub" width="168" height="30"></a>
+    <nav class="club-nav" aria-label="Main">
+      <a href="../projects/" aria-current="page">Projects</a>
+      <a href="../about/">About</a>
+      <a href="https://github.com/GeiserX">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="a-hero">
+    <div class="wrap">
+      <h1>Projects</h1>
+      <p class="a-lede">Software you run on your own hardware. Each project has its own page with what it does, how to run it and its licence.</p>
+    </div>
+  </section>
+  <div class="wrap">
+    <div class="proj-grid" id="all"></div>
+    <noscript><p>The project list needs JavaScript. The pages are also on <a href="https://github.com/GeiserX/OwnDataClub/tree/main/projects">GitHub</a>.</p></noscript>
+  </div>
+</main>
+
+<footer class="club-footer">
+  <div class="wrap">
+    <div>
+      <img src="../assets/brand/logo.svg" alt="OwnDataClub" width="145" height="26">
+      <p>Software you run yourself. Data that stays yours.</p>
+    </div>
+    <ul>
+      <li><a href="https://github.com/GeiserX">GitHub</a></li>
+      <li><a href="https://x.com/OwnDataClub">X</a></li>
+      <li><a href="mailto:info@owndata.club">info@owndata.club</a></li>
+      <li><a href="../about/">About</a></li>
+    </ul>
+    <p class="fine">This site sets no cookies, runs no analytics and loads nothing from other servers. Its source is on <a href="https://github.com/GeiserX/OwnDataClub">GitHub</a>.</p>
+  </div>
+</footer>
+<style>
+  .proj-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; margin-top: 24px; }
+  .proj { display: flex; flex-direction: column; text-decoration: none; background: var(--ink-2); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  .proj:hover { border-color: var(--c); }
+  .proj img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top; width: 100%; border-bottom: 1px solid var(--line); }
+  .proj div { padding: 18px 20px 22px; }
+  .proj small { font: 600 12px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--c); }
+  .proj b { display: block; font: 700 24px var(--display); color: var(--paper); margin: 6px 0; }
+  .proj span { color: var(--mute); font-size: 15px; }
+</style>
+<script src="../assets/js/projects.js"></script>
+<script src="../assets/js/site.js"></script>
+<script>
+  ODC.render('#all', function (p) {
+    return '<a class="proj" style="--c:' + p.accent + '" href="' + p.href + '"><img src="' + p.img + '" alt="" loading="lazy" width="1400" height="875"><div><small>' + ODC.esc(p.category) + '</small><b>' + ODC.esc(p.name) + '</b><span>' + ODC.esc(p.summary) + '</span></div></a>';
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OwnHealth: The health data layer you own. | OwnDataClub</title>
+<meta name="description" content="Lab results, medical records, wearable data and genome findings in one self-hosted store, with a web dashboard and an MCP server for your own agent.">
+<meta name="theme-color" content="#0d1110">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OwnHealth | OwnDataClub">
+<meta property="og:description" content="Lab results, medical records, wearable data and genome findings in one self-hosted store, with a web dashboard and an MCP server for your own agent.">
+<meta property="og:image" content="https://owndata.club/assets/brand/og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@OwnDataClub">
+<link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/css/base.css">
+</head>
+<body style="--accent: #2DD4BF">
+<a class="skip" href="#main">Skip to content</a>
+<header class="club-header">
+  <div class="wrap">
+    <a class="club-logo" href="../../"><img src="../../assets/brand/logo.svg" alt="OwnDataClub" width="168" height="30"></a>
+    <nav class="club-nav" aria-label="Main">
+      <a href="../../projects/" aria-current="page">Projects</a>
+      <a href="../../about/">About</a>
+      <a href="https://github.com/GeiserX">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="p-hero">
+    <div class="wrap">
+      <div class="p-eyebrow">Health</div>
+      <h1>OwnHealth</h1>
+      <p class="p-tagline">The health data layer you own.</p>
+      <p class="p-summary">OwnHealth keeps your lab results, medical records from any country, wearable data and genome findings in one place you run yourself. You read it in a web page, or through an MCP server that lets your own agent answer questions with a source behind every value. There is no AI model inside OwnHealth.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://github.com/GeiserX/OwnHealth">View on GitHub</a>
+        <a class="btn" href="https://geiserx.github.io/OwnHealth/">Read the docs</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <figure class="p-shot">
+      <img src="../../assets/img/projects/ownhealth.jpg" alt="The OwnHealth family dashboard in the dark theme, with synthetic data" width="1400" height="875" loading="eager">
+      <figcaption>The family dashboard, with synthetic data. Image from the OwnHealth repository.</figcaption>
+    </figure>
+
+    <div class="p-grid">
+      <div>
+        <section class="p-section">
+          <h2>Features</h2>
+          <ul class="p-list">
+            <li>One dashboard for the whole family, with a profile per person and a status for each body system.</li>
+            <li>Lab results from PDFs, tracked over time, each linked to the exact page and position in its source.</li>
+            <li>Inboxes, so data arrives without an upload: a mailbox of its own, a watched folder, Paperless-ngx, the Android share target and an iOS Shortcut.</li>
+            <li>Imports FHIR and IPS bundles, C-CDA files, SMART Health Cards, the Apple Health export, Gadgetbridge and Nightscout.</li>
+            <li>Wearables: Oura, WHOOP, Polar and Withings, and exports from Garmin, Strava, Fitbit, LibreView and Dexcom Clarity.</li>
+            <li>Genome findings from OwnGenome, joined with your medicines and labs, and a drug check that quotes the CPIC guideline for your genotype.</li>
+            <li>An MCP server that reads cited records. Access follows the profile and token permissions.</li>
+            <li>Passkeys, a hash-chained audit log, each profile's files under its own key, a full export and restic backups.</li>
+          </ul>
+        </section>
+
+        <section class="p-section">
+          <h2>Run it yourself</h2>
+          <p>You need Docker with Compose v2. OwnHealth runs as one container, a single Rust binary with the web UI built in, next to PostgreSQL 17.</p><pre class="code"><code>git clone https://github.com/GeiserX/OwnHealth.git
+cd OwnHealth
+cp .env.example .env
+openssl rand -hex 32     # paste as OWNHEALTH_DB_PASSWORD in .env
+openssl rand -hex 32     # paste as OWNHEALTH_APP_DB_PASSWORD in .env
+openssl rand -hex 48     # paste as OWNHEALTH_SECRET_KEY in .env
+mkdir -m 700 secrets &amp;&amp; openssl rand -base64 32 | tr -d &#x27;\n&#x27; &gt; secrets/secrets_key &amp;&amp; chmod 644 secrets/secrets_key
+mkdir -p inbox &amp;&amp; sudo chown 10001:10001 inbox
+mkdir -p -m 700 keyring/ownhealth &amp;&amp; sudo chown 10001:10001 keyring/ownhealth
+docker compose up -d</code></pre><p>Open <code>http://localhost:8080</code> and create your account with a passkey. Keep a copy of <code>secrets/secrets_key</code> with your backups. The <a href="https://geiserx.github.io/OwnHealth/quickstart/">quick start</a> has the full walk-through, with a demo family.</p><p class="p-note">OwnHealth is for personal record keeping. It gives information, not a diagnosis, and it never tells anyone what to take or stop.</p>
+        </section>
+      </div>
+
+      <aside class="p-facts" aria-label="Facts">
+        <h2>At a glance</h2>
+        <dl>
+          <div><dt>License</dt><dd>AGPL-3.0-or-later</dd></div>
+          <div><dt>Runs on</dt><dd>Docker with Compose v2: one app container and PostgreSQL 17</dd></div>
+          <div><dt>Languages</dt><dd>English and Spanish, five more in beta</dd></div>
+          <div><dt>Your data</dt><dd>On your server. The app listens on 127.0.0.1 only.</dd></div>
+          <div><dt>Works with</dt><dd><a href="../owngenome/">OwnGenome</a> for genome findings</dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <section class="p-more">
+      <h2>More from the club</h2>
+      <div class="mini-grid" id="more"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="club-footer">
+  <div class="wrap">
+    <div>
+      <img src="../../assets/brand/logo.svg" alt="OwnDataClub" width="145" height="26">
+      <p>Software you run yourself. Data that stays yours.</p>
+    </div>
+    <ul>
+      <li><a href="https://github.com/GeiserX">GitHub</a></li>
+      <li><a href="https://x.com/OwnDataClub">X</a></li>
+      <li><a href="mailto:info@owndata.club">info@owndata.club</a></li>
+      <li><a href="../../about/">About</a></li>
+    </ul>
+    <p class="fine">This site sets no cookies, runs no analytics and loads nothing from other servers. Its source is on <a href="https://github.com/GeiserX/OwnDataClub">GitHub</a>.</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/projects.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script>
+  ODC.render('#more', function (p) {
+    return '<a class="mini" style="--c:' + p.accent + '" href="' + p.href + '"><b>' + ODC.esc(p.name) + '</b><span>' + ODC.esc(p.tagline) + '</span></a>';
+  }, { exclude: 'ownhealth' });
+</script>
+</body>
+</html>

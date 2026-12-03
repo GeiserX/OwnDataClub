@@ -1,0 +1,43 @@
+<p align="center">
+  <img src="docs/images/banner.svg" alt="OwnDataClub" width="100%">
+</p>
+
+<h1 align="center">OwnDataClub</h1>
+
+<p align="center">
+  <a href="https://github.com/GeiserX/OwnDataClub/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/GeiserX/OwnDataClub/ci.yml?style=flat-square&label=CI" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/GeiserX/OwnDataClub?style=flat-square" alt="License"></a>
+</p>
+
+OwnDataClub is the website of owndata.club: the case for self-hosting, and a page for each project we build to keep your data on hardware you control. It is plain HTML, CSS and a little JavaScript, with no build step, served by GitHub Pages.
+
+## Features
+
+- A page for each project, from one template, in the project's own colour: OwnGenome, OwnHealth, Telegram Archive, CashPilot, DeclaRenta, Pumperly, VPN Bypass, LynxPrompt and akou.
+- One list of projects in `assets/js/projects.js`, which every home page option and the project index read.
+- Four home page directions under `options/`, compared on one page, until one is picked.
+- An about page on the initiative and the person who builds it.
+- No cookies, no analytics, and no request to another server: the fonts and images are served from the site.
+- Dark theme, and layouts that work from a 390 px phone to a wide desktop.
+
+## Quick start
+
+```bash
+git clone https://github.com/GeiserX/OwnDataClub.git && cd OwnDataClub
+python3 -m http.server 8000
+python3 .github/scripts/check-site.py
+```
+
+Open http://localhost:8000. The check script confirms that every relative link and image exists, that each project has its page, and that nothing loads from another server. CI runs the same check, and every push to `main` deploys the site to GitHub Pages.
+
+## Documentation
+
+- [Adding a project](docs/adding-a-project.md): one entry in the list, one page from the template, one screenshot
+- [Custom domain](docs/custom-domain.md): moving the site from github.io to owndata.club
+- [Brand](docs/brand.md): the logo, the colours and the fonts
+
+There is no build step on purpose. Each page is a file you can open and edit, and nothing needs installing to publish a change.
+
+## License
+
+[AGPL-3.0-or-later](LICENSE). The fonts are under the SIL Open Font License 1.1 (`assets/fonts/`). Project screenshots come from each project's own repository.

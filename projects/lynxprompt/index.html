@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LynxPrompt: One set of AI coding rules, every file each tool reads. | OwnDataClub</title>
+<meta name="description" content="A self-hosted web app that turns one set of AI coding rules into AGENTS.md, CLAUDE.md, Cursor rules and 30 rule-file formats in all.">
+<meta name="theme-color" content="#0d1110">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LynxPrompt | OwnDataClub">
+<meta property="og:description" content="A self-hosted web app that turns one set of AI coding rules into AGENTS.md, CLAUDE.md, Cursor rules and 30 rule-file formats in all.">
+<meta property="og:image" content="https://owndata.club/assets/brand/og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@OwnDataClub">
+<link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/css/base.css">
+</head>
+<body style="--accent: #CBD5E1">
+<a class="skip" href="#main">Skip to content</a>
+<header class="club-header">
+  <div class="wrap">
+    <a class="club-logo" href="../../"><img src="../../assets/brand/logo.svg" alt="OwnDataClub" width="168" height="30"></a>
+    <nav class="club-nav" aria-label="Main">
+      <a href="../../projects/" aria-current="page">Projects</a>
+      <a href="../../about/">About</a>
+      <a href="https://github.com/GeiserX">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="p-hero">
+    <div class="wrap">
+      <div class="p-eyebrow">Developer tools</div>
+      <h1>LynxPrompt</h1>
+      <p class="p-tagline">One set of AI coding rules, every file each tool reads.</p>
+      <p class="p-summary">LynxPrompt is a self-hosted web app that turns one set of AI coding rules into the file each tool reads: AGENTS.md, CLAUDE.md, .cursor/rules/, Copilot instructions and more. A wizard writes the rules from your stack, and blueprints let a team share them. The lynxp CLI and the VS Code extension put the files into every repository.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://github.com/GeiserX/LynxPrompt">View on GitHub</a>
+        <a class="btn" href="https://geiserx.github.io/LynxPrompt/">Read the docs</a>
+        <a class="btn" href="https://lynxprompt.geiser.cloud">Try the hosted instance</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <figure class="p-shot">
+      <img src="../../assets/img/projects/lynxprompt.jpg" alt="The LynxPrompt wizard on its last step, with the generated rules and the formats to export" width="1400" height="875" loading="eager">
+      <figcaption>The wizard on its last step. Image from the LynxPrompt repository.</figcaption>
+    </figure>
+
+    <div class="p-grid">
+      <div>
+        <section class="p-section">
+          <h2>Features</h2>
+          <ul class="p-list">
+            <li>One set of rules for 26 coding agents, kept in one <code>AGENTS.md</code>, with slash commands for 18 of them.</li>
+            <li>A 12-step wizard, on the web or in the terminal, builds the rules from your project, stack, commands and code style.</li>
+            <li>Blueprints carry <code>[[VARIABLE|default]]</code> placeholders, so one blueprint fits many projects.</li>
+            <li>Each blueprint is private, shared with a team or public. Federation is opt-in.</li>
+            <li>The <code>lynxp</code> CLI and the VS Code extension work against any instance.</li>
+            <li>Sign in with a magic link, passkeys, GitHub or Google OAuth, or OIDC SSO.</li>
+            <li>Optional AI editing with your own Anthropic API key. It is off by default, and everything else works without it.</li>
+          </ul>
+        </section>
+
+        <section class="p-section">
+          <h2>Run it yourself</h2>
+          <pre class="code"><code>curl -O https://raw.githubusercontent.com/GeiserX/LynxPrompt/main/docker-compose.selfhost.yml -O https://raw.githubusercontent.com/GeiserX/LynxPrompt/main/docker-compose.mailpit.yml
+(umask 077; printf &#x27;NEXTAUTH_SECRET=%s\nDB_PASSWORD=%s\nADMIN_EMAIL=you@example.com\n&#x27; &quot;$(openssl rand -base64 32)&quot; &quot;$(openssl rand -hex 24)&quot; &gt; .env)
+docker compose -f docker-compose.selfhost.yml -f docker-compose.mailpit.yml up -d</code></pre><p>Put your own address in <code>ADMIN_EMAIL</code>, open <code>http://localhost:3000</code> and sign in with it. Read the sign-in link in Mailpit at <code>http://localhost:8025</code>. Helm and the other install channels are in <a href="https://geiserx.github.io/LynxPrompt/getting-started/">Getting started</a>.</p>
+        </section>
+      </div>
+
+      <aside class="p-facts" aria-label="Facts">
+        <h2>At a glance</h2>
+        <dl>
+          <div><dt>License</dt><dd>AGPL-3.0-or-later</dd></div>
+          <div><dt>Runs on</dt><dd>Docker Compose or Helm, amd64 and arm64</dd></div>
+          <div><dt>Formats</dt><dd>30 rule-file formats</dd></div>
+          <div><dt>Your data</dt><dd>On your instance, with PostgreSQL included</dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <section class="p-more">
+      <h2>More from the club</h2>
+      <div class="mini-grid" id="more"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="club-footer">
+  <div class="wrap">
+    <div>
+      <img src="../../assets/brand/logo.svg" alt="OwnDataClub" width="145" height="26">
+      <p>Software you run yourself. Data that stays yours.</p>
+    </div>
+    <ul>
+      <li><a href="https://github.com/GeiserX">GitHub</a></li>
+      <li><a href="https://x.com/OwnDataClub">X</a></li>
+      <li><a href="mailto:info@owndata.club">info@owndata.club</a></li>
+      <li><a href="../../about/">About</a></li>
+    </ul>
+    <p class="fine">This site sets no cookies, runs no analytics and loads nothing from other servers. Its source is on <a href="https://github.com/GeiserX/OwnDataClub">GitHub</a>.</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/projects.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script>
+  ODC.render('#more', function (p) {
+    return '<a class="mini" style="--c:' + p.accent + '" href="' + p.href + '"><b>' + ODC.esc(p.name) + '</b><span>' + ODC.esc(p.tagline) + '</span></a>';
+  }, { exclude: 'lynxprompt' });
+</script>
+</body>
+</html>

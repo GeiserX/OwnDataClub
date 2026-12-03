@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeclaRenta: Spanish tax returns from foreign broker reports. | OwnDataClub</title>
+<meta name="description" content="Turn reports from foreign brokers into the Spanish tax forms: Modelo 100, 720, 721 and D-6. Free, private and self-hostable.">
+<meta name="theme-color" content="#0d1110">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DeclaRenta | OwnDataClub">
+<meta property="og:description" content="Turn reports from foreign brokers into the Spanish tax forms: Modelo 100, 720, 721 and D-6. Free, private and self-hostable.">
+<meta property="og:image" content="https://owndata.club/assets/brand/og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@OwnDataClub">
+<link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/css/base.css">
+</head>
+<body style="--accent: #F5B83D">
+<a class="skip" href="#main">Skip to content</a>
+<header class="club-header">
+  <div class="wrap">
+    <a class="club-logo" href="../../"><img src="../../assets/brand/logo.svg" alt="OwnDataClub" width="168" height="30"></a>
+    <nav class="club-nav" aria-label="Main">
+      <a href="../../projects/" aria-current="page">Projects</a>
+      <a href="../../about/">About</a>
+      <a href="https://github.com/GeiserX">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="p-hero">
+    <div class="wrap">
+      <div class="p-eyebrow">Tax</div>
+      <h1>DeclaRenta</h1>
+      <p class="p-tagline">Spanish tax returns from foreign broker reports.</p>
+      <p class="p-summary">DeclaRenta reads the reports of your foreign broker and calculates the boxes of the Spanish income tax return, with FIFO and the official ECB exchange rates. Renta Web does not import that data, so without a tool you do it by hand. Use it at declarenta.com with no sign-up, or run it on your own machine with Docker.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://github.com/GeiserX/DeclaRenta">View on GitHub</a>
+        <a class="btn" href="https://declarenta.com/docs/">Read the docs</a>
+        <a class="btn" href="https://declarenta.com">Use it at declarenta.com</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <figure class="p-shot">
+      <img src="../../assets/img/projects/declarenta.jpg" alt="Modelo 100 results in DeclaRenta: boxes calculated from the reports of five brokers" width="1400" height="875" loading="eager">
+      <figcaption>Modelo 100 results for the 2024 tax year. The app is in Spanish. Image from the DeclaRenta repository.</figcaption>
+    </figure>
+
+    <div class="p-grid">
+      <div>
+        <section class="p-section">
+          <h2>Features</h2>
+          <ul class="p-list">
+            <li>Puts your sales from IBKR, Degiro and 11 other brokers into one FIFO, with the ECB rate for the day of each trade.</li>
+            <li>Calculates boxes 0328, 0331, 1633, 1637, 0029, 0027 and 0588 of the Modelo 100, with a guide to where each goes in Renta Web.</li>
+            <li>Writes the Modelo 720 file ready to upload to the AEAT, checked against the BOE specification, and warns you above 50,000 EUR.</li>
+            <li>Reviews the Modelo 721 (crypto) and guides the D-6 from the same files.</li>
+            <li>Handles splits, mergers, spin-offs and scrip dividends for shares, ETFs, options, futures, forex, bonds, CFDs and crypto.</li>
+            <li>Exports to JSON, CSV and PDF, with a trace of the currency engine to audit each figure.</li>
+            <li>Calculates everything in your browser: no account, no analytics and no upload. The only connection is to the ECB for exchange rates.</li>
+          </ul>
+        </section>
+
+        <section class="p-section">
+          <h2>Run it yourself</h2>
+          <p>Run your own copy with one command:</p><pre class="code"><code>docker run -p 8080:80 drumsergio/declarenta:0.66.21</code></pre><p>Then open <code>http://localhost:8080</code>. Newer versions are on the <a href="https://github.com/GeiserX/DeclaRenta/releases">releases page</a>. Sample files, the CLI and static hosting are in <a href="https://declarenta.com/docs/getting-started/">Primeros pasos</a>.</p><p class="p-note">DeclaRenta helps you calculate. It is not tax advice. Check every amount, or ask a professional, before you file. The return is the responsibility of the person who signs it.</p>
+        </section>
+      </div>
+
+      <aside class="p-facts" aria-label="Facts">
+        <h2>At a glance</h2>
+        <dl>
+          <div><dt>License</dt><dd>AGPL-3.0-or-later</dd></div>
+          <div><dt>Runs on</dt><dd>Your browser, or Docker</dd></div>
+          <div><dt>Language</dt><dd>Spanish</dd></div>
+          <div><dt>Your data</dt><dd>Never leaves your browser</dd></div>
+          <div><dt>News</dt><dd><a href="https://t.me/declarenta">@declarenta</a> on Telegram</dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <section class="p-more">
+      <h2>More from the club</h2>
+      <div class="mini-grid" id="more"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="club-footer">
+  <div class="wrap">
+    <div>
+      <img src="../../assets/brand/logo.svg" alt="OwnDataClub" width="145" height="26">
+      <p>Software you run yourself. Data that stays yours.</p>
+    </div>
+    <ul>
+      <li><a href="https://github.com/GeiserX">GitHub</a></li>
+      <li><a href="https://x.com/OwnDataClub">X</a></li>
+      <li><a href="mailto:info@owndata.club">info@owndata.club</a></li>
+      <li><a href="../../about/">About</a></li>
+    </ul>
+    <p class="fine">This site sets no cookies, runs no analytics and loads nothing from other servers. Its source is on <a href="https://github.com/GeiserX/OwnDataClub">GitHub</a>.</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/projects.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script>
+  ODC.render('#more', function (p) {
+    return '<a class="mini" style="--c:' + p.accent + '" href="' + p.href + '"><b>' + ODC.esc(p.name) + '</b><span>' + ODC.esc(p.tagline) + '</span></a>';
+  }, { exclude: 'declarenta' });
+</script>
+</body>
+</html>

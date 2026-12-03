@@ -1,0 +1,113 @@
+<!doctype html>
+<!--
+  Product page template. To add a project:
+  1. Add its entry to assets/js/projects.js (slug, name, accent, tagline, summary, links, image).
+  2. Copy this file to projects/<slug>/index.html and replace every {{FIELD}}.
+  3. Put a screenshot at assets/img/projects/<slug>.jpg (1400 px wide).
+  Keep every claim true to the project's own README.
+-->
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{NAME}}: {{TAGLINE}} | OwnDataClub</title>
+<meta name="description" content="{{SUMMARY}}">
+<meta name="theme-color" content="#0d1110">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{NAME}} | OwnDataClub">
+<meta property="og:description" content="{{SUMMARY}}">
+<meta property="og:image" content="https://owndata.club/assets/brand/og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@OwnDataClub">
+<link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/css/base.css">
+</head>
+<body style="--accent: {{ACCENT}}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="club-header">
+  <div class="wrap">
+    <a class="club-logo" href="../../"><img src="../../assets/brand/logo.svg" alt="OwnDataClub" width="168" height="30"></a>
+    <nav class="club-nav" aria-label="Main">
+      <a href="../../projects/" aria-current="page">Projects</a>
+      <a href="../../about/">About</a>
+      <a href="https://github.com/GeiserX">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="p-hero">
+    <div class="wrap">
+      <div class="p-eyebrow">{{CATEGORY}}</div>
+      <h1>{{NAME}}</h1>
+      <p class="p-tagline">{{TAGLINE}}</p>
+      <p class="p-summary">{{PITCH}}</p>
+      <div class="btns">
+        {{BUTTONS}}
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <figure class="p-shot">
+      <img src="../../assets/img/projects/{{SLUG}}.jpg" alt="{{SHOT_ALT}}" width="1400" height="{{SHOT_H}}" loading="eager">
+      <figcaption>{{SHOT_CAPTION}}</figcaption>
+    </figure>
+
+    <div class="p-grid">
+      <div>
+        <section class="p-section">
+          <h2>Features</h2>
+          <ul class="p-list">
+            {{FEATURES}}
+          </ul>
+        </section>
+
+        <section class="p-section">
+          <h2>Run it yourself</h2>
+          {{QUICKSTART}}
+        </section>
+      </div>
+
+      <aside class="p-facts" aria-label="Facts">
+        <h2>At a glance</h2>
+        <dl>
+          {{FACTS}}
+        </dl>
+      </aside>
+    </div>
+
+    <section class="p-more">
+      <h2>More from the club</h2>
+      <div class="mini-grid" id="more"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="club-footer">
+  <div class="wrap">
+    <div>
+      <img src="../../assets/brand/logo.svg" alt="OwnDataClub" width="145" height="26">
+      <p>Software you run yourself. Data that stays yours.</p>
+    </div>
+    <ul>
+      <li><a href="https://github.com/GeiserX">GitHub</a></li>
+      <li><a href="https://x.com/OwnDataClub">X</a></li>
+      <li><a href="mailto:info@owndata.club">info@owndata.club</a></li>
+      <li><a href="../../about/">About</a></li>
+    </ul>
+    <p class="fine">This site sets no cookies, runs no analytics and loads nothing from other servers. Its source is on <a href="https://github.com/GeiserX/OwnDataClub">GitHub</a>.</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/projects.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script>
+  ODC.render('#more', function (p) {
+    return '<a class="mini" style="--c:' + p.accent + '" href="' + p.href + '"><b>' + ODC.esc(p.name) + '</b><span>' + ODC.esc(p.tagline) + '</span></a>';
+  }, { exclude: '{{SLUG}}' });
+</script>
+</body>
+</html>

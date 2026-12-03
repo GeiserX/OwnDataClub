@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OwnGenome: Whole-genome analysis on your own hardware. | OwnDataClub</title>
+<meta name="description" content="Analyse your own whole-genome sequencing data on consumer hardware, with no cloud account and no subscription.">
+<meta name="theme-color" content="#0d1110">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OwnGenome | OwnDataClub">
+<meta property="og:description" content="Analyse your own whole-genome sequencing data on consumer hardware, with no cloud account and no subscription.">
+<meta property="og:image" content="https://owndata.club/assets/brand/og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@OwnDataClub">
+<link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/css/base.css">
+</head>
+<body style="--accent: #C084FC">
+<a class="skip" href="#main">Skip to content</a>
+<header class="club-header">
+  <div class="wrap">
+    <a class="club-logo" href="../../"><img src="../../assets/brand/logo.svg" alt="OwnDataClub" width="168" height="30"></a>
+    <nav class="club-nav" aria-label="Main">
+      <a href="../../projects/" aria-current="page">Projects</a>
+      <a href="../../about/">About</a>
+      <a href="https://github.com/GeiserX">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="p-hero">
+    <div class="wrap">
+      <div class="p-eyebrow">Genomics</div>
+      <h1>OwnGenome</h1>
+      <p class="p-tagline">Whole-genome analysis on your own hardware.</p>
+      <p class="p-summary">OwnGenome takes raw sequencing data (FASTQ, BAM or VCF) from any vendor and produces a full genomic profile. Every step runs locally in Docker containers, each with a hard memory limit and no network.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://github.com/GeiserX/OwnGenome">View on GitHub</a>
+        <a class="btn" href="https://geiserx.github.io/OwnGenome/">Read the docs</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <figure class="p-shot">
+      <img src="../../assets/img/projects/owngenome.jpg" alt="The OwnGenome live site: a genome report with its findings" width="1400" height="1093" loading="eager">
+      <figcaption>The live site, which shows each genome as a report. Image from the OwnGenome repository.</figcaption>
+    </figure>
+
+    <div class="p-grid">
+      <div>
+        <section class="p-section">
+          <h2>Features</h2>
+          <ul class="p-list">
+            <li>Reads FASTQ, BAM, VCF or Illumina ORA from any vendor (Nebula, Dante Labs, Sequencing.com, Novogene, DRAGEN), plus Nanopore and PacBio HiFi long reads.</li>
+            <li>Calls SNPs and indels with DeepVariant, and structural and copy number variants with Manta, Delly and CNVpytor merged into a consensus.</li>
+            <li>Screens ClinVar, runs CPSR cancer predisposition panels and annotates with VEP, CADD, SpliceAI, REVEL and AlphaMissense.</li>
+            <li>Pharmacogenomics with PharmCAT, pypgx and CPIC drug recommendations.</li>
+            <li>HLA typing, repeat expansions, telomere length, mitochondrial haplogroup, ancestry and polygenic risk scores.</li>
+            <li>Optional family analysis of two or more relatives, and a couple carrier screen.</li>
+            <li>Ends in an HTML report and a MultiQC summary. One Nextflow pipeline runs it all, and every step also runs on its own as a bash script.</li>
+          </ul>
+        </section>
+
+        <section class="p-section">
+          <h2>Run it yourself</h2>
+          <p>You need Docker 20.10 or later, bash 4.4 or later, Java 17 or later and Nextflow. Put your reads under <code>$GENOME_DIR/&lt;sample&gt;/</code>, then:</p><pre class="code"><code>git clone https://github.com/GeiserX/OwnGenome.git &amp;&amp; cd OwnGenome
+git checkout &quot;$(git tag --list &#x27;v[0-9]*&#x27; --sort=-v:refname | head -n 1)&quot;
+export GENOME_DIR=/path/to/your/data SAMPLE=your_name
+./scripts/setup.sh $GENOME_DIR
+./scripts/validate-setup.sh $SAMPLE
+./scripts/run-all.sh $SAMPLE male       # or female</code></pre><p>The <a href="https://geiserx.github.io/OwnGenome/getting-started/">getting started guide</a> has the install steps for Linux, macOS and Windows with WSL2. Try the <a href="https://geiserx.github.io/OwnGenome/quick-test/">quick test</a> on public data first.</p><p class="p-note">OwnGenome is for education and research. It is not a medical device and has no clinical validation. Discuss any finding with a qualified health professional.</p>
+        </section>
+      </div>
+
+      <aside class="p-facts" aria-label="Facts">
+        <h2>At a glance</h2>
+        <dl>
+          <div><dt>License</dt><dd>GPL-3.0-or-later</dd></div>
+          <div><dt>Runs on</dt><dd>Linux, macOS or Windows with WSL2, in Docker</dd></div>
+          <div><dt>Memory</dt><dd>16 GB at least, 32 GB recommended</dd></div>
+          <div><dt>Disk</dt><dd>500 GB per sample from a BAM, about 700 GB from FASTQ</dd></div>
+          <div><dt>Time</dt><dd>About 21 hours per sample from FASTQ on a 16-thread server</dd></div>
+          <div><dt>Your data</dt><dd>Stays on your machine. No script uploads it.</dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <section class="p-more">
+      <h2>More from the club</h2>
+      <div class="mini-grid" id="more"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="club-footer">
+  <div class="wrap">
+    <div>
+      <img src="../../assets/brand/logo.svg" alt="OwnDataClub" width="145" height="26">
+      <p>Software you run yourself. Data that stays yours.</p>
+    </div>
+    <ul>
+      <li><a href="https://github.com/GeiserX">GitHub</a></li>
+      <li><a href="https://x.com/OwnDataClub">X</a></li>
+      <li><a href="mailto:info@owndata.club">info@owndata.club</a></li>
+      <li><a href="../../about/">About</a></li>
+    </ul>
+    <p class="fine">This site sets no cookies, runs no analytics and loads nothing from other servers. Its source is on <a href="https://github.com/GeiserX/OwnDataClub">GitHub</a>.</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/projects.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script>
+  ODC.render('#more', function (p) {
+    return '<a class="mini" style="--c:' + p.accent + '" href="' + p.href + '"><b>' + ODC.esc(p.name) + '</b><span>' + ODC.esc(p.tagline) + '</span></a>';
+  }, { exclude: 'owngenome' });
+</script>
+</body>
+</html>

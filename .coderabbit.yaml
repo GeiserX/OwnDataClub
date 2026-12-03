@@ -1,0 +1,28 @@
+language: "en-US"
+tone_instructions: "Be direct and concise. No fluff."
+
+reviews:
+  profile: "chill"
+  high_level_summary: true
+  collapse_walkthrough: true
+  poem: false
+  sequence_diagrams: false
+  suggested_reviewers: false
+  auto_review:
+    enabled: true
+    drafts: false
+  path_filters:
+    - "!assets/fonts/**"
+    - "!assets/img/**"
+    - "!options/shots/**"
+    - "!**/*.png"
+    - "!**/*.jpg"
+  path_instructions:
+    - path: "**/*.html"
+      instructions: |
+        Every claim about a project must match that project's own README.
+        Links and asset paths must stay relative, so the site works under github.io/OwnDataClub/ and at the root of owndata.club.
+        Nothing may load from another server: no CDN, web font service or analytics.
+    - path: "assets/js/projects.js"
+      instructions: |
+        Each entry needs a matching projects/<slug>/index.html and an image that exists.

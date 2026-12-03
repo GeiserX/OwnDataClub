@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Not found | OwnDataClub</title>
+<meta name="theme-color" content="#0d1110">
+<style>body{background:#0d1110;color:#d9dcd6;font:17px/1.6 system-ui,sans-serif;display:grid;place-items:center;min-height:90vh;margin:0;text-align:center}h1{color:#f1eee4;font-size:44px;margin:0 0 8px}a{color:#3be38b}</style>
+</head>
+<body>
+<main>
+<h1>Page not found</h1>
+<p>This page does not exist. <a id="home" href="/">Go to the home page</a>.</p>
+</main>
+<script>
+  // Works both under github.io/OwnDataClub/ and at the root of a custom domain.
+  if (location.pathname.indexOf('/OwnDataClub/') === 0) document.getElementById('home').href = '/OwnDataClub/';
+</script>
+</body>
+</html>

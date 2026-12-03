@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telegram Archive: Your Telegram history, on your own disk. | OwnDataClub</title>
+<meta name="description" content="Back up one or more Telegram accounts to a machine you host, with edits, deleted messages and a web viewer that never talks to Telegram.">
+<meta name="theme-color" content="#0d1110">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Telegram Archive | OwnDataClub">
+<meta property="og:description" content="Back up one or more Telegram accounts to a machine you host, with edits, deleted messages and a web viewer that never talks to Telegram.">
+<meta property="og:image" content="https://owndata.club/assets/brand/og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@OwnDataClub">
+<link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/css/base.css">
+</head>
+<body style="--accent: #818CF8">
+<a class="skip" href="#main">Skip to content</a>
+<header class="club-header">
+  <div class="wrap">
+    <a class="club-logo" href="../../"><img src="../../assets/brand/logo.svg" alt="OwnDataClub" width="168" height="30"></a>
+    <nav class="club-nav" aria-label="Main">
+      <a href="../../projects/" aria-current="page">Projects</a>
+      <a href="../../about/">About</a>
+      <a href="https://github.com/GeiserX">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="p-hero">
+    <div class="wrap">
+      <div class="p-eyebrow">Archive</div>
+      <h1>Telegram Archive</h1>
+      <p class="p-tagline">Your Telegram history, on your own disk.</p>
+      <p class="p-summary">Telegram Archive backs up one or more Telegram accounts to a machine you host. It saves messages, media, edits and deletions to SQLite or PostgreSQL on your own disk. A web viewer lets you read and search what it saved, and it never talks to Telegram.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://github.com/GeiserX/Telegram-Archive">View on GitHub</a>
+        <a class="btn" href="https://geiserx.github.io/Telegram-Archive/">Read the docs</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <figure class="p-shot">
+      <img src="../../assets/img/projects/telegram-archive.jpg" alt="A group chat in the Telegram Archive viewer, with a pinned message, a photo album, replies and reactions" width="1400" height="875" loading="eager">
+      <figcaption>A group chat in the viewer. Image from the Telegram Archive repository.</figcaption>
+    </figure>
+
+    <div class="p-grid">
+      <div>
+        <section class="p-section">
+          <h2>Features</h2>
+          <ul class="p-list">
+            <li>Saves new messages, media, edits and reactions as they happen, and runs a daily pass that fetches only what is new.</li>
+            <li>Keeps every edit with its earlier text, and every deleted message with its text and media.</li>
+            <li>Saves each photo, video or document once, however many chats share it.</li>
+            <li>A viewer that reads like Telegram, with folders, forum topics, reactions and search across every chat.</li>
+            <li>Backs up several accounts into one archive, and imports Telegram Desktop exports.</li>
+            <li>Turns voice messages into searchable text through a transcription server you run or rent.</li>
+            <li>Gives other people a login to chosen chats, or a share link that opens one chat.</li>
+            <li>Read-only containers with every capability dropped, for amd64 and arm64, or a plain pip install.</li>
+          </ul>
+        </section>
+
+        <section class="p-section">
+          <h2>Run it yourself</h2>
+          <p>You need Docker Compose, and an <code>api_id</code> and <code>api_hash</code> for your account from <a href="https://my.telegram.org/apps">my.telegram.org/apps</a>.</p><pre class="code"><code>curl -fsSLO https://raw.githubusercontent.com/GeiserX/Telegram-Archive/main/docker-compose.yml
+cat &gt; .env &lt;&lt;&#x27;EOF&#x27;
+TELEGRAM_API_ID=12345678
+TELEGRAM_API_HASH=0123456789abcdef0123456789abcdef
+TELEGRAM_PHONE=+15551234567
+VIEWER_USERNAME=admin
+VIEWER_PASSWORD=choose-a-long-password
+VIEWER_TIMEZONE=Europe/London
+EOF
+mkdir -p data &amp;&amp; sudo chown -R 1000:1000 data
+docker compose run --rm telegram-backup python -m telegram_archive auth
+docker compose up -d</code></pre><p>Then open <code>http://127.0.0.1:8000</code>, sign in with the viewer username and password, and watch the first backup fill the chat list. <a href="https://geiserx.github.io/Telegram-Archive/getting-started/docker/">Run with Docker</a> has every step.</p>
+        </section>
+      </div>
+
+      <aside class="p-facts" aria-label="Facts">
+        <h2>At a glance</h2>
+        <dl>
+          <div><dt>License</dt><dd>GPL-3.0-or-later</dd></div>
+          <div><dt>Runs on</dt><dd>Docker on amd64 or arm64, or pip</dd></div>
+          <div><dt>Storage</dt><dd>SQLite or PostgreSQL on your disk</dd></div>
+          <div><dt>Your data</dt><dd>On your machine. The viewer never contacts Telegram.</dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <section class="p-more">
+      <h2>More from the club</h2>
+      <div class="mini-grid" id="more"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="club-footer">
+  <div class="wrap">
+    <div>
+      <img src="../../assets/brand/logo.svg" alt="OwnDataClub" width="145" height="26">
+      <p>Software you run yourself. Data that stays yours.</p>
+    </div>
+    <ul>
+      <li><a href="https://github.com/GeiserX">GitHub</a></li>
+      <li><a href="https://x.com/OwnDataClub">X</a></li>
+      <li><a href="mailto:info@owndata.club">info@owndata.club</a></li>
+      <li><a href="../../about/">About</a></li>
+    </ul>
+    <p class="fine">This site sets no cookies, runs no analytics and loads nothing from other servers. Its source is on <a href="https://github.com/GeiserX/OwnDataClub">GitHub</a>.</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/projects.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script>
+  ODC.render('#more', function (p) {
+    return '<a class="mini" style="--c:' + p.accent + '" href="' + p.href + '"><b>' + ODC.esc(p.name) + '</b><span>' + ODC.esc(p.tagline) + '</span></a>';
+  }, { exclude: 'telegram-archive' });
+</script>
+</body>
+</html>

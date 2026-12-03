@@ -22,7 +22,7 @@ The text in every logo file is converted to paths, so the files need no font.
 | Paper | `#F1EEE4` | Headings and the wordmark |
 | Club green | `#3BE38B` | The mark, links and highlights |
 | Mute | `#8A9590` | Secondary text |
-| Amber | `#FFB648` | A second accent, used by home page option D |
+| Amber | `#FFB648` | A second accent |
 
 Each project page also has the project's own accent colour, set in `assets/js/projects.js`.
 
@@ -33,4 +33,4 @@ All four fonts are under the SIL Open Font License 1.1 and are served from `asse
 - Space Grotesk: the wordmark and headings
 - Inter: body text
 - JetBrains Mono: labels and code
-- Fraunces: the serif in home page options A and D
+- Fraunces: a serif for display text

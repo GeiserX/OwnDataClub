@@ -14,8 +14,7 @@ OwnDataClub is the website of owndata.club: the case for self-hosting, and a pag
 ## Features
 
 - A page for each project, from one template, in the project's own colour: OwnGenome, OwnHealth, Telegram Archive, CashPilot, DeclaRenta, Pumperly, VPN Bypass, LynxPrompt and akou.
-- One list of projects in `assets/js/projects.js`, which every home page option and the project index read.
-- Four home page directions under `options/`, compared on one page, until one is picked.
+- One list of projects in `assets/js/projects.js`, which the home page and the project index read.
 - An about page on the initiative and the person who builds it.
 - No cookies, no analytics, and no request to another server: the fonts and images are served from the site.
 - Dark theme, and layouts that work from a 390 px phone to a wide desktop.

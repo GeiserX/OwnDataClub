@@ -67,20 +67,16 @@ Their explanation was that I was young. Young blood, they said, makes a lot of r
 
 If it had been up to them, nothing would have changed. The hamartoma would have gone to surgery, and I would have faced the same risk as the people in that study.
 
-## Where I am now
+## Why I keep building OwnGenome
 
-The hamartoma stays. My last MRI, in September 2026, measured it at 5.0 cm, 1 mm more than eight months earlier, and the radiologist called it uncomplicated. I'll keep watching it with an MRI now and then. My haemolysis is mild, and the plan is a blood test and a visit once a year.
+The hamartoma is still there, and still growing slowly. The ache is still there too. I'll live with both.
 
-The ache is still there, and I've accepted it. My spleen, the organ I was ready to give up, turns out to be one of the things keeping me alive. I'll keep it, whatever it takes.
+What I won't forget is how I got here. I didn't find this because I'm a doctor or because I was lucky. I found it because I had my own data in my hands, all of it, and a way to act on it: my genome, twelve years of blood tests, and an AI that could read them together and tell me what to ask next. A haptoglobin test I'd never heard of. A pattern spread across 200 reports. A link to my father that nobody had ever made.
 
-## What I take from this
+The doctors made the diagnosis, and they said the hard no. But I was the one who walked in with the file.
 
-I don't think an AI replaces a doctor. The diagnosis came from haematologists who ran the right tests and said a hard no. What changed my story was everything before that visit:
+So I owe a real thank-you to AI, and to OwnGenome. That's why I keep working on it so hard, release after release. It isn't a toy for geneticists. It's a tool for ordinary people, like me, who have their own data and deserve to understand it. It runs on your own machine, because your genome and your medical history are the most private data you will ever have.
 
-- **All my data was in one place**: my genome and twelve years of lab reports, read together instead of one appointment at a time.
-- **A tool read all of it at once** and saw a pattern no single report could show. Later, the same pattern turned up in my father's old blood tests.
-- **I could keep asking the next question**, and then the one after that, until I walked into the clinic with a file instead of a feeling.
-
-That is why OwnGenome exists, and why it runs on your own hardware. Your genome and your medical history are the most private data you will ever have. Mine saved my life.
+Mine saved my life.
 
 *This is my story, not medical advice. If something here sounds familiar, take your own data to your own doctor.*

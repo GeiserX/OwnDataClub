@@ -59,7 +59,11 @@ When my father was 55, he had a thrombosis in the central artery of the retina o
 
 My father died in 2023 of a myelodysplastic syndrome, a cancer of the bone marrow. After my diagnosis I got hold of his old records. His blood tests from 2010 show the same dense red cells as mine. He never had a genetic test, so this isn't proof, but my genome had already pointed to his side of the family as the most likely source of the variant. I am convinced he had the same condition, and that it was behind that clot in his eye, even with his spleen in place.
 
-And one more thing still makes me shake my head. A few months after his death, in January 2024, the public health system ran an extended blood workup on me, haematology included. The high reticulocytes are in that report. So is the high MCHC. Together they are the classic picture of what we both had. Nobody joined the dots, and the hamartoma went on towards surgery.
+And this is the part I still can't get over. A few months after his death, in January 2024, haematologists in the Spanish public health system looked at my blood, precisely because of what had happened to him. The high reticulocytes were right there in their report. So was the high MCHC. Together they are the classic picture of what we both had.
+
+Their explanation was that I was young. Young blood, they said, makes a lot of reticulocytes, and everything was normal. Nobody ordered a haptoglobin. Nobody asked about my father's eye. They sent me home.
+
+If it had been up to them, nothing would have changed. The hamartoma would have gone to surgery, and I would have joined the people in that study.
 
 ## Where I am now
 

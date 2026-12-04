@@ -7,6 +7,7 @@ A project needs three things: an entry in the list, a page and a screenshot.
    - `runs`: where it runs, from `Docker`, `macOS` and `Browser`. The home page filters on it.
    - `accent`: the project's colour, as a hex value. Pick one that differs from the colours already in the list.
    - `tagline` and `summary`: one line and one or two sentences, true to the project's README.
+   - `image`: the screenshot path, `assets/img/projects/<slug>.jpg`. Leave it out only for a `tier: 'more'` entry.
    - `repo`, `docs` and `site`: the links. Set `site` to `null` when there is no hosted instance.
 2. Copy `templates/project.html` to `projects/<slug>/index.html` and replace every `{{FIELD}}`. Take each feature, requirement and command from the project's own README.
 3. Save a screenshot as `assets/img/projects/<slug>.jpg`, 1400 px wide. On macOS: `sips -s format jpeg -s formatOptions 82 --resampleWidth 1400 shot.png --out assets/img/projects/<slug>.jpg`.

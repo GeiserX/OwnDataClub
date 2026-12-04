@@ -4,7 +4,7 @@ date: 2026-12-04
 description: I was weeks away from having my spleen removed. For people with the blood disorder I didn't know I had, that operation is followed by clots, strokes and lifelong blood thinners. Here's how reading my genome and twelve years of lab reports with an AI found it in time.
 ---
 
-On 24 September 2026 a haematologist told me that the operation I had been preparing for over a year was off. It wasn't postponed. It was **contraindicated**, and blood thinners would not make it safe. I asked twice, and twice the answer was no.
+On 24 September 2026 a haematologist told me that the operation I had been preparing for over a year was off. It wasn't postponed. It was **strongly contraindicated**, and blood thinners would not make it safe. I asked twice, and twice the answer was no.
 
 The operation was a splenectomy, the removal of my spleen. People with the condition I turned out to have don't do well after that operation. In the largest study of them, 12 of 16 who had the operation went on to develop blood clots: in the vein that feeds the liver, in the lungs, in the brain. These are the clots that kill people. Until a few weeks before that visit, nobody, me included, knew I had the condition.
 
@@ -49,7 +49,9 @@ In xerocytosis the spleen does a quiet, vital job: it filters those stiff cells 
 
 In the largest series published, 12 of 16 people with xerocytosis who had their spleen removed went on to have 19 thrombotic events between them. There were clots in the portal vein, strokes, and clots in the lungs that turned into chronic pulmonary hypertension. The four people in that series with the rarer form, caused by the KCNN4 gene, had no clots after the operation. All eight with a confirmed PIEZO1 change, the form I have, had clots; so did the four who were never genotyped [(Picard et al., 2019)](https://pubmed.ncbi.nlm.nih.gov/30655378/). The European guideline for these red-cell disorders advises against splenectomy in xerocytosis, and 100% of its experts agreed [(Iolascon et al., 2017)](https://pubmed.ncbi.nlm.nih.gov/28550188/).
 
-That is the operation I was weeks away from. It was meant to remove a benign lump that had never hurt me. For someone like me, it is followed by clots more often than not.
+That is the operation I was weeks away from. And I wanted it. The hamartoma isn't silent: I feel it. The area around my spleen aches and bothers me most days, and taking the spleen out looked like the way to make that stop.
+
+I'd rather live with that ache. In the study above, every patient with my form of the condition had clots after the operation. A sore side is something I can put up with. A clot in my portal vein, my lungs or my brain is not.
 
 ## My father's eye
 
@@ -63,13 +65,13 @@ And this is the part I still can't get over. A few months after his death, in Ja
 
 Their explanation was that I was young. Young blood, they said, makes a lot of reticulocytes, and everything was normal. Nobody ordered a haptoglobin. They sent me home.
 
-If it had been up to them, nothing would have changed. The hamartoma would have gone to surgery, and I would have joined the people in that study.
+If it had been up to them, nothing would have changed. The hamartoma would have gone to surgery, and I would have faced the same risk as the people in that study.
 
 ## Where I am now
 
 The hamartoma stays. My last MRI, in September 2026, measured it at 5.0 cm, 1 mm more than eight months earlier, and the radiologist called it uncomplicated. I'll keep watching it with an MRI now and then. My haemolysis is mild, and the plan is a blood test and a visit once a year.
 
-My spleen, the organ I was ready to give up, turns out to be one of the things keeping me alive. I'll keep it, whatever it takes.
+The ache is still there, and I've accepted it. My spleen, the organ I was ready to give up, turns out to be one of the things keeping me alive. I'll keep it, whatever it takes.
 
 ## What I take from this
 

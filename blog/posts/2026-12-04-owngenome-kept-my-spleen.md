@@ -46,11 +46,11 @@ Later I also got my father's old records. His blood tests from 2010 show the sam
 
 ## The sentence that cancelled the operation
 
-At the end of August I took everything to my family doctor in one file: the lab series, the haptoglobin, the variant, and what it could mean. The referral went to haematology at my public hospital. They ran a full haemolysis study, and on 24 September 2026 they gave it a name: **hereditary xerocytosis**. It is a condition in which red cells lose water through an over-active PIEZO1 channel and turn stiff and dense.
+At the end of August I took everything to my family doctor in one file: the lab series, the haptoglobin, the variant, and what it could mean. The referral went to haematology at my public hospital. They ran a full haemolysis study, and on 24 September 2026 they gave it a name: **hereditary xerocytosis**. It is a condition in which red cells lose water and turn stiff and dense. It has two known genetic forms. Mine is the common one, where the PIEZO1 channel stays open too much.
 
 Then came the sentence that matters. **With xerocytosis, removing the spleen is contraindicated.** I asked whether blood thinners would change that. The answer was no, and they said it twice.
 
-The medical literature is blunt about why. In the largest series published, 12 of 16 people with xerocytosis who had their spleen removed went on to have 19 thrombotic events between them. Some were clots in the portal vein, some were strokes, and some were clots in the lungs [(Picard et al., 2019)](https://pubmed.ncbi.nlm.nih.gov/30655378/). The European guideline for these red-cell disorders advises against splenectomy in xerocytosis, and 100% of its experts agreed [(Iolascon et al., 2017)](https://pubmed.ncbi.nlm.nih.gov/28550188/).
+The medical literature is blunt about why. In the largest series published, 12 of 16 people with xerocytosis who had their spleen removed went on to have 19 thrombotic events between them. Some were clots in the portal vein, some were strokes, and some were clots in the lungs. The four people in that series with the rarer form, caused by the KCNN4 gene, had no clots at all after the operation. The clots came in the other group, the one I belong to [(Picard et al., 2019)](https://pubmed.ncbi.nlm.nih.gov/30655378/). The European guideline for these red-cell disorders advises against splenectomy in xerocytosis, and 100% of its experts agreed [(Iolascon et al., 2017)](https://pubmed.ncbi.nlm.nih.gov/28550188/).
 
 So the operation I had been weeks away from was the wrong one for my body, and possibly a dangerous one. It was meant to remove a benign lump, and it could have left me with clots for life.
 

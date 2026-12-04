@@ -61,7 +61,7 @@ My father died in 2023 of a myelodysplastic syndrome, a cancer of the bone marro
 
 And this is the part I still can't get over. A few months after his death, in January 2024, haematologists in the Spanish public health system looked at my blood, precisely because of what had happened to him. The high reticulocytes were right there in their report. So was the high MCHC. Together they are the classic picture of what we both had.
 
-Their explanation was that I was young. Young blood, they said, makes a lot of reticulocytes, and everything was normal. Nobody ordered a haptoglobin. Nobody asked about my father's eye. They sent me home.
+Their explanation was that I was young. Young blood, they said, makes a lot of reticulocytes, and everything was normal. Nobody ordered a haptoglobin. They sent me home.
 
 If it had been up to them, nothing would have changed. The hamartoma would have gone to surgery, and I would have joined the people in that study.
 

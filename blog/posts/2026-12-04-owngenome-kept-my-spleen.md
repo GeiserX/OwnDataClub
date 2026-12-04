@@ -22,7 +22,7 @@ I decided to use the delay. I wanted to understand what I was about to give up b
 
 ## Asking my own data what to test
 
-At the time I was reading my genome with an AI. I had my DNA data, a pile of lab reports going back to 2012, and a lot of questions. That work became [OwnGenome](https://owndata.club/projects/owngenome/), an app that runs on your own machine and lets an AI read your whole genome together with your medical records.
+At the time I was reading my genome with an AI. I had my DNA data, a pile of lab reports going back to 2012, and a lot of questions. That work became [OwnGenome](../../projects/owngenome/), an app that runs on your own machine and lets an AI read your whole genome together with your medical records.
 
 ![The OwnGenome report for a demo person: what to act on, what to tell a prescriber, and what is only worth a look](../images/owngenome-report.jpg)
 
@@ -89,7 +89,7 @@ Mine saved my life.
 
 If you want to try it on your own data:
 
-- [The OwnGenome project page](https://owndata.club/projects/owngenome/)
+- [The OwnGenome project page](../../projects/owngenome/)
 - [Getting started](https://geiserx.github.io/OwnGenome/getting-started/)
 - [The code, open source, on GitHub](https://github.com/GeiserX/OwnGenome)
 

@@ -5,8 +5,8 @@
 <h1 align="center">OwnDataClub</h1>
 
 <p align="center">
-  <a href="https://github.com/GeiserX/OwnDataClub/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/GeiserX/OwnDataClub/ci.yml?style=flat-square&label=CI" alt="CI"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/GeiserX/OwnDataClub?style=flat-square" alt="License"></a>
+  <a href="https://github.com/OwnDataClub/OwnDataClub/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/OwnDataClub/OwnDataClub/ci.yml?style=flat-square&label=CI" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/OwnDataClub/OwnDataClub?style=flat-square" alt="License"></a>
 </p>
 
 OwnDataClub is the website of owndata.club: the case for self-hosting, and a page for each project we build to keep your data on hardware you control. It is plain HTML, CSS and a little JavaScript, with no build step, served by GitHub Pages.
@@ -22,7 +22,7 @@ OwnDataClub is the website of owndata.club: the case for self-hosting, and a pag
 ## Quick start
 
 ```bash
-git clone https://github.com/GeiserX/OwnDataClub.git && cd OwnDataClub
+git clone https://github.com/OwnDataClub/OwnDataClub.git && cd OwnDataClub
 python3 -m http.server 8000
 python3 .github/scripts/check-site.py
 ```

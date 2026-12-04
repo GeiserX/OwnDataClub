@@ -16,7 +16,7 @@ OwnDataClub is the website of owndata.club: the case for self-hosting, and a pag
 - A page for each project, from one template, in the project's own colour: OwnGenome, OwnHealth, Telegram Archive, CashPilot, DeclaRenta, Pumperly, VPN Bypass, LynxPrompt and akou.
 - One list of projects in `assets/js/projects.js`, which the home page and the project index read.
 - An about page on the initiative and the person who builds it.
-- No cookies, no analytics, and no request to another server: the fonts and images are served from the site.
+- Self-hosted Umami counts pageviews without cookies. The site serves its own fonts and images.
 - Dark theme, and layouts that work from a 390 px phone to a wide desktop.
 
 ## Quick start
@@ -27,7 +27,7 @@ python3 -m http.server 8000
 python3 .github/scripts/check-site.py
 ```
 
-Open http://localhost:8000. The check script confirms that every relative link and image exists, that each project has its page, and that nothing loads from another server. CI runs the same check, and every push to `main` deploys the site to GitHub Pages.
+Open http://localhost:8000. The check script confirms that every relative link and image exists, that each project has its page, and that the only external script is the self-hosted Umami tracker. CI runs the same check, and every push to `main` deploys the site to GitHub Pages.
 
 ## Documentation
 

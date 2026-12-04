@@ -6,7 +6,7 @@ description: I was weeks away from having my spleen removed. For people with the
 
 On 24 September 2026 a haematologist told me that the operation I had been preparing for over a year was off. It wasn't postponed. It was **contraindicated**, and blood thinners would not make it safe. I asked twice, and twice the answer was no.
 
-The operation was a splenectomy, the removal of my spleen. People with the condition I turned out to have don't do well after that operation. Most of them develop blood clots: in the vein that feeds the liver, in the lungs, in the brain. These are the clots that kill people. Until a few weeks before that visit, nobody, me included, knew I had the condition.
+The operation was a splenectomy, the removal of my spleen. People with the condition I turned out to have don't do well after that operation. In the largest study of them, 12 of 16 who had the operation went on to develop blood clots: in the vein that feeds the liver, in the lungs, in the brain. These are the clots that kill people. Until a few weeks before that visit, nobody, me included, knew I had the condition.
 
 This is how I found out, and why I believe my own data, and an AI that could read all of it, saved my life.
 
@@ -16,29 +16,26 @@ In April 2024 I went for an abdominal ultrasound about something else. The repor
 
 Two years and several scans later, that line had a name. It was a **splenic hamartoma**, a benign growth made of the spleen's own tissue. Nobody has ever reported a hamartoma turning malignant. Mine, though, was big, almost 5 cm, and the report placed it at the hilum, where the main vessels enter the spleen. Because of where it was, the answer was always the same. I asked several surgeons, and every one of them told me the best option was to take out the whole spleen.
 
-By December 2025 the plan was in motion. I had the vaccines you need before a splenectomy. A haematologist signed that there was no blood reason against the operation. Then a bad bronchitis put me in hospital for four days, and the date slipped.
+By December 2025 the plan was in motion. I had the vaccines you need before a splenectomy. A haematologist signed that there was no blood reason against the operation. Then a bad chest infection put me in hospital for four days, and the date slipped. (I believe the vaccines themselves set it off. Maybe I'll tell that story another day.)
 
 I decided to use the delay. I wanted to understand what I was about to give up before I gave it up.
 
-## Asking my own DNA what to test
+## Asking my own data what to test
 
 At the time I was reading my genome with an AI. I had my DNA data, a pile of lab reports going back to 2012, and a lot of questions. That work became [OwnGenome](https://owndata.club/projects/owngenome/), an app that runs on your own machine and lets an AI read your whole genome together with your medical records.
 
-One evening I asked it something simple: *given my DNA, what should I ask my doctor to test?*
+One evening I asked it something simple: *given my DNA and my blood tests, what should I ask my doctor to test that nobody has tested yet?*
 
-Its first answer was **homocysteine**. My genome carries variants in three genes of the methylation pathway (MTHFR, COMT and BHMT), and these genes affect how the body clears homocysteine. In all my years of blood work nobody had ever measured it. In March 2026 I took the list to my doctor. Homocysteine came back high, 13.5 µmol/L, and folate came back below range.
+One of its answers was **haptoglobin**. I had never heard the word. In twelve years of blood work nobody had ever measured it. Haptoglobin is the protein that mops up haemoglobin when red blood cells break apart. When it disappears, the usual reason is that red cells are being destroyed faster than normal.
 
-It was a modest result. What mattered was the habit it started: from then on, every test I asked for had a reason written next to it, and every result went back into the same place as the rest of my data.
+In August 2026 the result came back: **below 10 mg/dL, too low to measure. Effectively zero.** A clean repeat six days later read the same.
 
 ## The pattern that was there all along
 
-Over the summer I kept pulling the thread. I had my own whole genome sequenced, and in August 2026 a panel came back with a value I had never seen before. **Haptoglobin was below 10 mg/dL**, too low to measure. Haptoglobin is the protein that mops up haemoglobin when red blood cells break apart. When it disappears, the usual reason is that red cells are being destroyed faster than normal. A clean repeat six days later read the same.
-
-So we went back through everything. The AI and I read about 200 PDFs of lab reports from 2012 on, line by line, and the same picture came up again and again:
+That zero sent the AI back through everything. It read about 200 PDFs of my lab reports from 2012 on, line by line. (Well, the AI did the reading. I mostly watched.) The same picture came up again and again:
 
 - **MCHC above range on 13 different blood tests**, across several labs and analysers, from the age of 18. MCHC measures how densely packed with haemoglobin the red cells are.
 - **High reticulocytes on three separate occasions.** Reticulocytes are young red cells; the bone marrow sends more of them out when it has to replace cells that die early.
-- In hindsight, the low folate fit too. A body that makes red cells faster burns through folate faster.
 
 My red cells were breaking down too early, and my marrow kept up so well that I never became anaemic. Nothing in a single report looked alarming. Only all of them side by side did.
 
@@ -50,7 +47,7 @@ At the end of August I took everything to my family doctor in one file: the lab 
 
 In xerocytosis the spleen does a quiet, vital job: it filters those stiff cells out of the blood. The usual explanation is that, without the spleen, those cells stay in circulation and the blood clots far more easily. The medical literature is blunt about what follows.
 
-In the largest series published, 12 of 16 people with xerocytosis who had their spleen removed went on to have 19 thrombotic events between them. There were clots in the portal vein, strokes, and clots in the lungs that turned into chronic pulmonary hypertension. The four people in that series with the rarer form, caused by the KCNN4 gene, had no clots after the operation. The clots came in the other group, the one I belong to [(Picard et al., 2019)](https://pubmed.ncbi.nlm.nih.gov/30655378/). The European guideline for these red-cell disorders advises against splenectomy in xerocytosis, and 100% of its experts agreed [(Iolascon et al., 2017)](https://pubmed.ncbi.nlm.nih.gov/28550188/).
+In the largest series published, 12 of 16 people with xerocytosis who had their spleen removed went on to have 19 thrombotic events between them. There were clots in the portal vein, strokes, and clots in the lungs that turned into chronic pulmonary hypertension. The four people in that series with the rarer form, caused by the KCNN4 gene, had no clots after the operation. All eight with a confirmed PIEZO1 change, the form I have, had clots; so did the four who were never genotyped [(Picard et al., 2019)](https://pubmed.ncbi.nlm.nih.gov/30655378/). The European guideline for these red-cell disorders advises against splenectomy in xerocytosis, and 100% of its experts agreed [(Iolascon et al., 2017)](https://pubmed.ncbi.nlm.nih.gov/28550188/).
 
 That is the operation I was weeks away from. It was meant to remove a benign lump that had never hurt me. For someone like me, it is followed by clots more often than not.
 
@@ -75,7 +72,7 @@ My spleen, the organ I was ready to give up, turns out to be one of the things k
 I don't think an AI replaces a doctor. The diagnosis came from haematologists who ran the right tests and said a hard no. What changed my story was everything before that visit:
 
 - **All my data was in one place**: my genome and twelve years of lab reports, read together instead of one appointment at a time.
-- **A tool read all of it at once** and saw a pattern no single report could show, not in mine and not in my father's.
+- **A tool read all of it at once** and saw a pattern no single report could show. Later, the same pattern turned up in my father's old blood tests.
 - **I could keep asking the next question**, and then the one after that, until I walked into the clinic with a file instead of a feeling.
 
 That is why OwnGenome exists, and why it runs on your own hardware. Your genome and your medical history are the most private data you will ever have. Mine saved my life.

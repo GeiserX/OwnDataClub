@@ -24,6 +24,10 @@ I decided to use the delay. I wanted to understand what I was about to give up b
 
 At the time I was reading my genome with an AI. I had my DNA data, a pile of lab reports going back to 2012, and a lot of questions. That work became [OwnGenome](https://owndata.club/projects/owngenome/), an app that runs on your own machine and lets an AI read your whole genome together with your medical records.
 
+![The OwnGenome report for a demo person: what to act on, what to tell a prescriber, and what is only worth a look](../images/owngenome-report.jpg)
+
+*An OwnGenome report, on demo data. It starts with what needs a doctor, then what a prescriber should know, then what is only worth a look.*
+
 One evening I asked it something simple: *given my DNA and my blood tests, what should I ask my doctor to test that nobody has tested yet?*
 
 One of its answers was **haptoglobin**. I had never heard the word. In twelve years of blood work nobody had ever measured it. Haptoglobin is the protein that mops up haemoglobin when red blood cells break apart. When it disappears, the usual reason is that red cells are being destroyed faster than normal.
@@ -78,5 +82,15 @@ The doctors made the diagnosis, and they said the hard no. But I was the one who
 So I owe a real thank-you to AI, and to OwnGenome. That's why I keep working on it so hard, release after release. It isn't a toy for geneticists. It's a tool for ordinary people, like me, who have their own data and deserve to understand it. It runs on your own machine, because your genome and your medical history are the most private data you will ever have.
 
 Mine saved my life.
+
+![OwnGenome's 3D genome explorer, zoomed in to single bases at the UGT1A1 promoter of a demo genome](../images/owngenome-3d-explorer.jpg)
+
+*Coming next to OwnGenome: a 3D explorer that zooms from the cell nucleus down to single DNA letters. Here it shows a demo genome at the UGT1A1 gene, the one behind Gilbert's syndrome.*
+
+If you want to try it on your own data:
+
+- [The OwnGenome project page](https://owndata.club/projects/owngenome/)
+- [Getting started](https://geiserx.github.io/OwnGenome/getting-started/)
+- [The code, open source, on GitHub](https://github.com/GeiserX/OwnGenome)
 
 *This is my story, not medical advice. If something here sounds familiar, take your own data to your own doctor.*

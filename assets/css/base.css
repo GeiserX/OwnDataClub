@@ -109,7 +109,7 @@ pre.code .c { color: var(--mute); }
 .mini b { font: 700 18px var(--display); color: var(--paper); display: block; }
 .mini span { font-size: 14px; color: var(--mute); }
 @media (max-width: 900px) {
-  .p-grid { grid-template-columns: 1fr; }
+  .p-grid { grid-template-columns: minmax(0, 1fr); }
   .p-facts { position: static; }
 }
 

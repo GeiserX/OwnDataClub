@@ -1,6 +1,6 @@
 # OwnDataClub
 
-The website of owndata.club: plain HTML, CSS and a little JavaScript, served by GitHub Pages. There is no build step.
+The website of owndata.club: plain HTML, CSS and a little JavaScript, served by GitHub Pages. The only build step renders the blog posts from Markdown.
 
 ## Layout
 
@@ -10,6 +10,8 @@ The website of owndata.club: plain HTML, CSS and a little JavaScript, served by 
 - `assets/js/projects.js`: the one list of projects. The home page and the project index read it.
 - `assets/css/base.css`: fonts, colours, the shared header and footer, and the product and about page styles.
 - `assets/brand/`, `assets/fonts/`, `assets/img/projects/`: logos, self-hosted fonts and project screenshots.
+- `blog/posts/`: one Markdown file per post. `blog/images/` holds their images. `templates/blog.html` is the page shell.
+- `.github/scripts/build-site.py`: copies the site into `_site/` and renders the blog, its index and its Atom feed.
 
 ## Rules
 
@@ -17,7 +19,8 @@ The website of owndata.club: plain HTML, CSS and a little JavaScript, served by 
 - Use self-hosted Umami for pageviews. Serve all other scripts, fonts and images from this site.
 - Every claim on a project page must match that project's own README. Do not invent numbers.
 - Adding a project: follow `docs/adding-a-project.md`.
-- Before you push, run `python3 .github/scripts/check-site.py`. CI runs it too.
+- Writing a post: follow `docs/writing-a-post.md`.
+- Before you push, run `python3 .github/scripts/build-site.py && python3 .github/scripts/check-site.py _site`. CI runs both.
 
 <!-- BEGIN BEADS INTEGRATION v:1 profile:minimal hash:970c3bf2 -->
 ## Beads Issue Tracker

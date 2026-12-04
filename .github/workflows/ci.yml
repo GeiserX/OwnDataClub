@@ -14,5 +14,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Check links, project pages and third-party loads
-        run: python3 .github/scripts/check-site.py
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Build the site and the blog
+        run: |
+          pip install -r .github/scripts/requirements.txt
+          python3 .github/scripts/build-site.py
+      - name: Check links, project pages, the blog and third-party loads
+        run: python3 .github/scripts/check-site.py _site

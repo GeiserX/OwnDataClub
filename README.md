@@ -9,7 +9,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/github/license/OwnDataClub/OwnDataClub?style=flat-square" alt="License"></a>
 </p>
 
-OwnDataClub is the website of owndata.club: the case for self-hosting, and a page for each project we build to keep your data on hardware you control. It is plain HTML, CSS and a little JavaScript, with no build step, served by GitHub Pages.
+OwnDataClub is the website of owndata.club: the case for self-hosting, and a page for each project we build to keep your data on hardware you control. It is plain HTML, CSS and a little JavaScript, served by GitHub Pages. One small Python script renders the blog from Markdown.
 
 ## Features
 
@@ -17,6 +17,7 @@ OwnDataClub is the website of owndata.club: the case for self-hosting, and a pag
 - An "...and more" section with smaller cards: CashPilot, VPN Bypass, the GenieACS tools, tailscale-rs, the ISP software, the music library tools, Biblical Atlas, Radares Anunciados, the Jellyfin tools and the awesome lists.
 - A "member of OwnDataClub" badge, `assets/badge/member.svg`, for the README of every member repository.
 - One list of projects in `assets/js/projects.js`, which the home page and the project index read.
+- A blog: one Markdown file per post in `blog/posts/`, with an index and an Atom feed. Drafts never publish.
 - An about page on the initiative and the person who builds it.
 - Self-hosted Umami counts pageviews without cookies. The site serves its own fonts and images.
 - Dark theme, and layouts that work from a 390 px phone to a wide desktop.
@@ -25,19 +26,21 @@ OwnDataClub is the website of owndata.club: the case for self-hosting, and a pag
 
 ```bash
 git clone https://github.com/OwnDataClub/OwnDataClub.git && cd OwnDataClub
-python3 -m http.server 8000
-python3 .github/scripts/check-site.py
+pip install -r .github/scripts/requirements.txt
+python3 .github/scripts/build-site.py && python3 .github/scripts/check-site.py _site
+python3 -m http.server -d _site 8000
 ```
 
-Open http://localhost:8000. The check script confirms that every relative link and image exists, that each project has its page, and that the only external script is the self-hosted Umami tracker. CI runs the same check, and every push to `main` deploys the site to GitHub Pages.
+Open http://localhost:8000. The check script confirms that the build wrote the blog and its feed, that every relative link and image exists, that each project has its page, and that the only external script is the self-hosted Umami tracker. CI runs the same check, and every push to `main` deploys the site to GitHub Pages.
 
 ## Documentation
 
 - [Adding a project](docs/adding-a-project.md): one entry in the list, one page from the template, one screenshot
+- [Writing a post](docs/writing-a-post.md): one Markdown file, from the GitHub web editor or a local clone
 - [Custom domain](docs/custom-domain.md): moving the site from github.io to owndata.club
 - [Brand](docs/brand.md): the logo, the colours and the fonts
 
-There is no build step on purpose. Each page is a file you can open and edit, and nothing needs installing to publish a change.
+Each page is a file you can open and edit. The blog build needs one pinned package, Python-Markdown, and runs in the Pages workflow.
 
 ## License
 

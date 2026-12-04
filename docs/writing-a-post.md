@@ -1,0 +1,51 @@
+# Writing a post
+
+A post is one Markdown file in `blog/posts/`. Add the file, merge it to `main`, and the site publishes it. No other file needs a change.
+
+## The file
+
+Name it `YYYY-MM-DD-slug.md`, such as `2026-12-04-why-self-host.md`. The part after the date becomes the address: `https://owndata.club/blog/why-self-host/`.
+
+Start the file with this front matter:
+
+```markdown
+---
+title: Why we self-host
+date: 2026-12-04
+description: One or two sentences for the blog list, link previews and the feed.
+cover: ../images/why-self-host.jpg
+draft: true
+---
+
+The post starts here, in normal Markdown.
+```
+
+- `title`, `date` and `description` are required. The build stops with an error if one is missing.
+- `cover` is optional. It shows above the post and in link previews.
+- `draft: true` keeps the post off the site. Remove the line, or set it to `false`, to publish.
+
+## Images
+
+Put images in `blog/images/`. In the post, link them as `../images/name.jpg`. The same path works in the GitHub preview of the file and on the site. Keep images under 1400 px wide.
+
+## From a phone or the browser
+
+1. Open https://github.com/OwnDataClub/OwnDataClub/tree/main/blog/posts and choose **Add file**, then **Create new file**.
+2. Type the file name and the post, then choose **Commit changes** and **Create a new branch** and open a pull request.
+3. Merge the pull request. The site shows the post a minute or two later.
+
+To upload an image, open `blog/images/` and choose **Add file**, then **Upload files**, in the same branch.
+
+## Preview on your computer
+
+Install the one dependency once with `pip install -r .github/scripts/requirements.txt`. Then run:
+
+```bash
+python3 .github/scripts/build-site.py && python3 -m http.server -d _site 8000
+```
+
+Open http://localhost:8000/blog/. Drafts do not show in the preview either. Set `draft: false` while you look, and set it back before you commit if the post is not ready.
+
+## What the build makes
+
+`.github/scripts/build-site.py` runs in the Pages workflow. It copies the site into `_site/` and renders each post that is not a draft into `blog/<slug>/index.html`, with the header, footer, fonts and Umami tag of the other pages. It also writes `blog/index.html`, newest post first, and the Atom feed `blog/feed.xml`. `check-site.py _site` then checks every link and image of the result.

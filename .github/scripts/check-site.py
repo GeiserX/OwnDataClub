@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Checks the static site without a browser.
+"""Checks the built site without a browser.
+
+Usage: python3 .github/scripts/check-site.py [folder]
+Run it on the output of build-site.py (_site by default), because the blog pages exist only there.
 
 - Every relative href and src in every HTML page points at a file that exists.
 - Every project in assets/js/projects.js has projects/<slug>/index.html and its image.
@@ -14,8 +17,11 @@ import sys
 from html.parser import HTMLParser
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-SKIP_DIRS = {'.git', '.github', 'templates', 'node_modules', '.beads'}
+REPO = Path(__file__).resolve().parents[2]
+ROOT = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else REPO / '_site'
+if not (ROOT / 'index.html').exists():
+    sys.exit(f'check-site: {ROOT} has no index.html. Run python3 .github/scripts/build-site.py first.')
+SKIP_DIRS = {'.git', '.github', 'templates', 'node_modules', '.beads', '_site'}
 problems = []
 
 
@@ -72,6 +78,11 @@ for page in pages():
             continue
         if not target_exists(page, ref):
             problems.append(f'{rel}: {key}="{ref}" points at nothing')
+
+# The blog index and the feed must exist.
+for f in ('blog/index.html', 'blog/feed.xml'):
+    if not (ROOT / f).exists():
+        problems.append(f'{f} is missing: build-site.py did not write the blog')
 
 # The project list and the project pages must match.
 data = (ROOT / 'assets/js/projects.js').read_text(encoding='utf-8')

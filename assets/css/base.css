@@ -146,3 +146,30 @@ pre.code .c { color: var(--mute); }
 .repo-list a:hover { color: var(--accent); }
 .repo-list span { display: block; color: var(--mute); font-size: 15px; margin-top: 2px; }
 .repo-list em { font: 600 11px var(--mono); font-style: normal; text-transform: uppercase; letter-spacing: 0.06em; color: var(--mute); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; margin-left: 8px; vertical-align: 2px; }
+
+/* Blog */
+.post-list { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 14px; }
+.post-list a { display: block; text-decoration: none; background: var(--ink-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; }
+.post-list a:hover { border-color: var(--green); }
+.post-list time { font: 600 12px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--green); }
+.post-list b { display: block; font: 700 24px/1.2 var(--display); color: var(--paper); margin: 6px 0; }
+.post-list span { color: var(--mute); font-size: 15px; }
+.post-empty { color: var(--mute); }
+.post { max-width: 760px; padding-top: 64px; }
+.post h1 { font-size: clamp(36px, 6vw, 56px); }
+.post-date { font: 600 13px var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--green); margin-bottom: 14px; }
+.post-lede { font: 500 21px/1.45 var(--display); color: var(--paper); }
+.post-cover { border-radius: var(--radius); border: 1px solid var(--line); margin: 28px 0; }
+.post-body h2 { font-size: 30px; margin-top: 1.6em; }
+.post-body h3 { font-size: 22px; margin-top: 1.4em; }
+.post-body a { color: var(--green); }
+.post-body img { border-radius: var(--radius); margin: 1em 0; }
+.post-body pre { background: #080b0a; border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; overflow-x: auto; color: #cfe9da; }
+.post-body :not(pre) > code { background: var(--ink-3); border-radius: 6px; padding: 1px 6px; }
+.post-body blockquote { border-left: 3px solid var(--green); margin: 1em 0; padding: 2px 0 2px 18px; color: var(--mute); }
+.post-body table { border-collapse: collapse; width: 100%; margin: 1em 0; }
+.post-body th, .post-body td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+.post-back a { color: var(--mute); }
+.discord-cta { margin-top: 64px; display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; justify-content: space-between; background: var(--ink-2); border: 1px solid var(--line); border-radius: 18px; padding: 22px 24px; }
+.discord-cta b { display: block; font: 700 20px var(--display); color: var(--paper); }
+.discord-cta span { color: var(--mute); font-size: 15px; }

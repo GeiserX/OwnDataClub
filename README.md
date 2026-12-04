@@ -13,7 +13,9 @@ OwnDataClub is the website of owndata.club: the case for self-hosting, and a pag
 
 ## Features
 
-- A page for each project, from one template, in the project's own colour: OwnGenome, OwnHealth, Telegram Archive, CashPilot, DeclaRenta, Pumperly, VPN Bypass, LynxPrompt and akou.
+- A page for each project, from one template, in the project's own colour. The full products sit at the top: OwnGenome, OwnHealth, Telegram Archive, DeclaRenta, Pumperly, LynxPrompt, akou, the Duplicacy tools and the Wayback Archive tools.
+- An "...and more" section with smaller cards: CashPilot, VPN Bypass, the GenieACS tools, tailscale-rs, the ISP software, the music library tools, Biblical Atlas, Radares Anunciados, the Jellyfin tools and the awesome lists.
+- A "member of OwnDataClub" badge, `assets/badge/member.svg`, for the README of every member repository.
 - One list of projects in `assets/js/projects.js`, which the home page and the project index read.
 - An about page on the initiative and the person who builds it.
 - Self-hosted Umami counts pageviews without cookies. The site serves its own fonts and images.

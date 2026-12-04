@@ -125,3 +125,24 @@ pre.code .c { color: var(--mute); }
 .a-beliefs b { color: var(--paper); font: 700 19px var(--display); display: block; margin-bottom: 4px; }
 .a-person { display: grid; grid-template-columns: 84px 1fr; gap: 22px; align-items: start; background: var(--ink-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
 .a-person img { width: 84px; height: 84px; border-radius: 18px; }
+
+/* Discord call to action: Discord's own mark and colour */
+.btn-discord { background: #5865f2; border-color: #5865f2; color: #fff; }
+.btn-discord:hover { background: #4752c4; border-color: #4752c4; }
+.btn-discord .discord-mark { flex: none; }
+.club-footer .btn-discord { margin-top: 4px; color: #fff; }
+.club-footer .btn-discord:hover { color: #fff; text-decoration: none; }
+
+/* "...and more": the second tier, smaller cards */
+.more-tier { margin-top: 72px; }
+.more-tier h2 { font-size: 30px; margin-bottom: 6px; }
+.more-tier > p { color: var(--mute); max-width: 680px; }
+.mini small { display: block; font: 600 11px var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--c); margin-bottom: 4px; }
+
+/* Ecosystem pages: the list of repositories */
+.repo-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.repo-list li { background: var(--ink-2); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: var(--radius); padding: 14px 18px; }
+.repo-list a { font: 700 17px var(--mono); color: var(--paper); text-decoration: none; }
+.repo-list a:hover { color: var(--accent); }
+.repo-list span { display: block; color: var(--mute); font-size: 15px; margin-top: 2px; }
+.repo-list em { font: 600 11px var(--mono); font-style: normal; text-transform: uppercase; letter-spacing: 0.06em; color: var(--mute); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; margin-left: 8px; vertical-align: 2px; }

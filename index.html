@@ -22,6 +22,9 @@
   .hero h1 { font-size: clamp(40px, 5.6vw, 68px); margin: 0 0 18px; }
   .hero h1 span { color: var(--green); }
   .hero p { font-size: 19px; color: var(--text); max-width: 600px; margin: 0; }
+  .hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 24px; }
+  .hero-cta span { color: var(--mute); font-size: 15px; }
+  .btn-lg { padding: 13px 22px; font-size: 16px; }
   .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
   .stat { background: var(--ink-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
   .stat b { display: block; font: 700 30px var(--display); color: var(--paper); }
@@ -88,6 +91,10 @@
     <div>
       <h1>Software you run yourself. <span>Data that stays yours.</span></h1>
       <p>Self-hosted tools for your health, your genome, your chats, your money and your calls. Pick one, run it on your own hardware, and keep the data on a disk you control.</p>
+      <div class="hero-cta">
+        <a class="btn btn-discord btn-lg" href="https://discord.gg/E2sPwpgp7H"><svg class="discord-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>Join us on Discord</a>
+        <span>Ask questions, share your setup and follow new releases.</span>
+      </div>
     </div>
     <div class="stats">
       <div class="stat"><b id="count">9</b><span>projects</span></div>
@@ -99,7 +106,13 @@
   <section id="projects" aria-label="Projects">
     <div class="filters" id="filters" role="group" aria-label="Filter by where it runs"></div>
     <div class="grid" id="grid"></div>
-    <noscript><ul><li><a href="projects/owngenome/">OwnGenome</a></li><li><a href="projects/ownhealth/">OwnHealth</a></li><li><a href="projects/telegram-archive/">Telegram Archive</a></li><li><a href="projects/cashpilot/">CashPilot</a></li><li><a href="projects/declarenta/">DeclaRenta</a></li><li><a href="projects/pumperly/">Pumperly</a></li><li><a href="projects/vpn-bypass/">VPN Bypass</a></li><li><a href="projects/lynxprompt/">LynxPrompt</a></li><li><a href="projects/akou/">akou</a></li></ul></noscript>
+    <noscript><ul><li><a href="projects/owngenome/">OwnGenome</a></li><li><a href="projects/ownhealth/">OwnHealth</a></li><li><a href="projects/telegram-archive/">Telegram Archive</a></li><li><a href="projects/cashpilot/">CashPilot</a></li><li><a href="projects/declarenta/">DeclaRenta</a></li><li><a href="projects/pumperly/">Pumperly</a></li><li><a href="projects/vpn-bypass/">VPN Bypass</a></li><li><a href="projects/lynxprompt/">LynxPrompt</a></li><li><a href="projects/akou/">akou</a></li><li><a href="projects/duplicacy/">Duplicacy ecosystem</a></li><li><a href="projects/wayback-archive/">Wayback Archive ecosystem</a></li><li><a href="projects/genieacs/">GenieACS ecosystem</a></li><li><a href="projects/tailscale-rs/">tailscale-rs and tailscaled-rs</a></li><li><a href="projects/isp-software/">ISP software</a></li><li><a href="projects/music/">Music library tools</a></li><li><a href="projects/biblical-atlas/">Biblical Atlas</a></li><li><a href="projects/radares-anunciados/">Radares Anunciados</a></li><li><a href="projects/jellyfin/">Jellyfin ecosystem</a></li><li><a href="projects/awesome-lists/">Awesome lists</a></li></ul></noscript>
+  </section>
+
+  <section class="more-tier" id="and-more" aria-labelledby="and-more-h">
+    <h2 id="and-more-h">&hellip;and more</h2>
+    <p>Smaller projects from the club: tools, integrations and curated lists. Each one has its own page.</p>
+    <div class="mini-grid" id="more-grid"></div>
   </section>
 
   <section class="why">
@@ -130,6 +143,7 @@
     <div>
       <img src="assets/brand/logo.svg" alt="OwnDataClub" width="164" height="26">
       <p>Software you run yourself. Data that stays yours.</p>
+      <a class="btn btn-discord" href="https://discord.gg/E2sPwpgp7H"><svg class="discord-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>Join us on Discord</a>
     </div>
     <ul>
       <li><a href="https://github.com/GeiserX">GitHub</a></li>
@@ -151,8 +165,11 @@
       '<h3>' + ODC.esc(p.name) + '</h3><p>' + ODC.esc(p.summary) + '</p>' +
       '<div class="acts"><a href="' + p.href + '">Details</a><a href="' + p.repo + '">GitHub</a></div></div></article>';
   };
-  ODC.render('#grid', card);
-  document.getElementById('count').textContent = ODC.projects.length;
+  ODC.render('#grid', card, { tier: 'top' });
+  ODC.render('#more-grid', function (p) {
+    return '<a class="mini" style="--c:' + p.accent + '" href="' + p.href + '"><small>' + ODC.esc(p.category) + '</small><b>' + ODC.esc(p.name) + '</b><span>' + ODC.esc(p.tagline) + '</span></a>';
+  }, { tier: 'more' });
+  document.getElementById('count').textContent = ODC.projects.filter(function (p) { return (p.tier || 'top') === 'top'; }).length;
   var cats = ['All', 'Docker', 'macOS', 'Browser'];
   var f = document.getElementById('filters');
   f.innerHTML = cats.map(function (c, i) { return '<button class="chip" type="button" aria-pressed="' + (i === 0) + '">' + ODC.esc(c) + '</button>'; }).join('');

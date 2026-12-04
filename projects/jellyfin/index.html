@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jellyfin ecosystem: Plugins and helpers for a self-hosted Jellyfin server | OwnDataClub</title>
+<meta name="description" content="Jellyfin plugins that add local AI subtitles, per-user resolution caps and missing book covers. Helpers around them, most run in Docker, make 720p copies, sync accounts with a Telegram channel, vet downloads and find orphaned torrent files.">
+<meta name="theme-color" content="#0d1110">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jellyfin ecosystem | OwnDataClub">
+<meta property="og:description" content="Jellyfin plugins that add local AI subtitles, per-user resolution caps and missing book covers. Helpers around them, most run in Docker, make 720p copies, sync accounts with a Telegram channel, vet downloads and find orphaned torrent files.">
+<meta property="og:image" content="https://owndata.club/assets/brand/og-1200x630.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@OwnDataClub">
+<link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/css/base.css">
+<script defer src="https://umami.geiser.cloud/script.js" data-website-id="ea1de2bf-b312-46a4-a98b-42479a3a85f2" data-domains="owndata.club"></script>
+</head>
+<body style="--accent: #A78BFA">
+<a class="skip" href="#main">Skip to content</a>
+<header class="club-header">
+  <div class="wrap">
+    <a class="club-logo" href="../../"><img src="../../assets/brand/logo.svg" alt="OwnDataClub" width="189" height="30"></a>
+    <nav class="club-nav" aria-label="Main">
+      <a href="../../projects/" aria-current="page">Projects</a>
+      <a href="../../about/">About</a>
+      <a href="https://github.com/GeiserX">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="p-hero">
+    <div class="wrap">
+      <div class="p-eyebrow">Media</div>
+      <h1>Jellyfin ecosystem</h1>
+      <p class="p-tagline">Plugins and helpers for a self-hosted Jellyfin server</p>
+      <p class="p-summary">Tools for people who run their own Jellyfin server. Three plugins write subtitles from the audio on your own hardware, cap the resolution each user can be served, and give books, comics and audiobooks a cover. The helpers, most of them in Docker, add 720p copies of a library and keep Jellyfin accounts in step with a Telegram channel. Others decide by your rules what downloads, and report files on disk that no qBittorrent torrent tracks.</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="https://github.com/GeiserX/whisper-subs">View whisper-subs on GitHub</a>
+        <a class="btn" href="#repos">All 7 repositories</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="p-grid">
+      <div>
+        <section class="p-section" id="repos">
+          <h2>Repositories</h2>
+          <ul class="repo-list">
+            <li><a href="https://github.com/GeiserX/whisper-subs">whisper-subs</a><span>Jellyfin plugin that writes subtitles for titles with none by transcribing their audio with local AI models.</span></li>
+            <li><a href="https://github.com/GeiserX/quality-gate">quality-gate</a><span>Jellyfin plugin that caps the video height each user can be served, from 480p to 4K, measured on the file&#x27;s real video stream.</span></li>
+            <li><a href="https://github.com/GeiserX/smart-covers">smart-covers</a><span>Jellyfin plugin that gives a cover to the books, comics and audiobooks Jellyfin leaves blank, from the file itself or Open Library and Google Books.</span></li>
+            <li><a href="https://github.com/GeiserX/quality-gate-encoder">quality-gate-encoder</a><span>Docker container that watches a Jellyfin library and adds a 720p HEVC, H.264 or AV1 copy beside every film and episode. It encodes on an Intel or NVIDIA GPU, or in software.</span></li>
+            <li><a href="https://github.com/GeiserX/qbittorrent-orphaned">qbittorrent-orphaned</a><span>Python utility that reports files on disk that no torrent in your qBittorrent instance tracks. It never deletes anything.</span></li>
+            <li><a href="https://github.com/GeiserX/jellyfin-telegram-channel-sync">jellyfin-telegram-channel-sync</a><span>Docker daemon that disables a Jellyfin account when its person leaves a private Telegram channel and enables it again when they rejoin.</span></li>
+            <li><a href="https://github.com/GeiserX/vettarr">vettarr</a><span>Takes a link, post, magnet, torrent, Seerr or AudioBookRequest request, checks it against rules you write, and downloads it, asks you first, or says no and why.</span></li>
+          </ul>
+        </section>
+      </div>
+
+      <aside class="p-facts" aria-label="Facts">
+        <h2>At a glance</h2>
+        <dl>
+          <div><dt>Repositories</dt><dd>7</dd></div>
+          <div><dt>License</dt><dd>GPL-3.0, AGPL-3.0</dd></div>
+          <div><dt>Runs on</dt><dd>Jellyfin, Docker</dd></div>
+          <div><dt>Start with</dt><dd><a href="https://github.com/GeiserX/whisper-subs">whisper-subs</a></dd></div>
+        </dl>
+      </aside>
+    </div>
+
+    <section class="p-more">
+      <h2>More from the club</h2>
+      <div class="mini-grid" id="more"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="club-footer">
+  <div class="wrap">
+    <div>
+      <img src="../../assets/brand/logo.svg" alt="OwnDataClub" width="164" height="26">
+      <p>Software you run yourself. Data that stays yours.</p>
+      <a class="btn btn-discord" href="https://discord.gg/E2sPwpgp7H"><svg class="discord-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>Join us on Discord</a>
+    </div>
+    <ul>
+      <li><a href="https://github.com/GeiserX">GitHub</a></li>
+      <li><a href="https://x.com/OwnDataClub">X</a></li>
+      <li><a href="https://discord.gg/E2sPwpgp7H">Discord</a></li>
+      <li><a href="mailto:info@owndata.club">info@owndata.club</a></li>
+      <li><a href="../../about/">About</a></li>
+    </ul>
+    <p class="fine">This site uses self-hosted Umami to count visits without cookies. Its source is on <a href="https://github.com/OwnDataClub/OwnDataClub">GitHub</a>.</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/projects.js"></script>
+<script src="../../assets/js/site.js"></script>
+<script>
+  ODC.render('#more', function (p) {
+    return '<a class="mini" style="--c:' + p.accent + '" href="' + p.href + '"><b>' + ODC.esc(p.name) + '</b><span>' + ODC.esc(p.tagline) + '</span></a>';
+  }, { exclude: 'jellyfin' });
+</script>
+</body>
+</html>

@@ -152,7 +152,7 @@ window.ODC_PROJECTS = [
     accent: '#A3E635',
     tagline: 'Rescue, compare and edit websites from the past',
     summary: 'Wayback-Archive downloads a site from the Wayback Machine and rebuilds it as a folder you can open offline. Sibling tools compare page versions, edit the rescued copy in the browser, mirror live pages with their videos, and fetch subtitles and EPUBs from a publication catalog.',
-    license: 'GPL-3.0, MIT',
+    license: 'GPL-3.0',
     repo: 'https://github.com/GeiserX/Wayback-Archive',
     docs: null,
     site: null,

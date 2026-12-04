@@ -11,7 +11,7 @@
     root: root,
     esc: esc,
     projects: (window.ODC_PROJECTS || []).map(function (p) {
-      return Object.assign({}, p, { href: root + 'projects/' + p.slug + '/', img: root + p.image });
+      return Object.assign({}, p, { href: root + 'projects/' + p.slug + '/', img: p.image ? root + p.image : null });
     }),
     // Fill every element matching `selector` with one card per project. `card(p, i)` returns HTML.
     // opts.exclude skips one slug. opts.tier keeps only 'top' (the full products) or 'more' (the smaller ones).

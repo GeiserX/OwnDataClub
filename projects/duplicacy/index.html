@@ -66,16 +66,12 @@
 
         <section class="p-section">
           <h2>Run it yourself</h2>
-          <pre class="code"><code># Duplicacy Web UI: receive the report it posts when a backup ends
-docker run -d --name duplicacy-exporter -p 9750:9750 -e MODE=webhook \
-  -v duplicacy-exporter-data:/data drumsergio/duplicacy-exporter:0.7.0
-
-# Duplicacy CLI: tail the log your backup job writes
+          <pre class="code"><code># Duplicacy CLI: read the log your backup job writes
 docker run -d --name duplicacy-exporter -p 9750:9750 -e MODE=log_tail \
   -e LOG_FILE=/logs/duplicacy.log -e MACHINE_NAME=$(hostname) -e SNAPSHOT_ID=my-snapshot \
   -v /path/to/duplicacy/logs:/logs:ro -v duplicacy-exporter-data:/data drumsergio/duplicacy-exporter:0.7.0
 
-curl -s localhost:9750/health</code></pre><p>From the duplicacy-exporter README. Each repository README has the full setup.</p>
+curl -s localhost:9750/health</code></pre><p>From the duplicacy-exporter README. It also covers webhook mode for the Duplicacy Web UI. That mode accepts reports without authentication, so publish its port only where Duplicacy Web UI is the one sender. Each repository README has the full setup.</p>
         </section>
       </div>
 

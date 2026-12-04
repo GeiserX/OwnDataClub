@@ -35,6 +35,6 @@ The badge is `assets/badge/member.svg`: 20 px high like a Shields badge, black, 
 
 ## Ecosystem pages and the two tiers
 
-`tier` in `assets/js/projects.js` decides where a project shows. Leave it out for a full product: it gets a large card in the top grid. Set `tier: 'more'` for the smaller projects: they get a small card in the "...and more" section and need no screenshot.
+`tier` in `assets/js/projects.js` decides where a project shows. Leave it out for a full product: it gets a large card in the top grid. Set `tier: 'more'` for the smaller projects: they get a small card in the "...and more" section and need no screenshot. For such a page, leave `image` out of the entry and delete the whole `<figure class="p-shot">` block from the copied template, or `check-site.py` reports a missing image.
 
 A page can cover a group of repositories, such as the Duplicacy tools. List each repository in the page's "Repositories" section with one line on what it does, taken from its README.

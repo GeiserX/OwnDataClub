@@ -33,7 +33,7 @@ def fail(msg):
 def front_matter(path):
     """Reads the `---` block at the top of a post. Values are plain strings, or true/false."""
     text = path.read_text(encoding='utf-8')
-    m = re.match(r'^---\s*\n(.*?)\n---\s*\n?(.*)$', text, re.S)
+    m = re.match(r'^---[ \t]*\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|$)(.*)$', text, re.S)
     if not m:
         fail(f'{path.relative_to(ROOT)}: the post must start with a --- front matter block')
     meta = {}
@@ -82,6 +82,9 @@ def nice_date(d):
 
 
 def build(out):
+    # Never delete the checkout: the output must be _site/ or a folder outside the repository.
+    if out != ROOT / '_site' and (out == ROOT or ROOT.is_relative_to(out) or out.is_relative_to(ROOT)):
+        fail(f'--out {out} overlaps the repository; use _site/ or a folder outside it')
     if out.exists():
         shutil.rmtree(out)
     out.mkdir(parents=True)

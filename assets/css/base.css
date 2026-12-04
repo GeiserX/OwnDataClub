@@ -70,7 +70,6 @@ pre.code .c { color: var(--mute); }
 .club-footer ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: flex-end; }
 .club-footer a { color: var(--text); text-decoration: none; }
 .club-footer a:hover { color: var(--paper); text-decoration: underline; }
-.club-footer .fine { grid-column: 1 / -1; font-size: 13px; border-top: 1px solid var(--line); padding-top: 18px; margin: 0; }
 @media (max-width: 720px) {
   .club-footer .wrap { grid-template-columns: 1fr; }
   .club-footer ul { justify-content: flex-start; }

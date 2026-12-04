@@ -14,7 +14,7 @@ The website of owndata.club: plain HTML, CSS and a little JavaScript, served by 
 ## Rules
 
 - Keep every link and asset path relative. The site must work under `/OwnDataClub/` on github.io and at the root of owndata.club.
-- Load nothing from another server: no CDN, web font service, analytics or live API call.
+- Use self-hosted Umami for pageviews. Serve all other scripts, fonts and images from this site.
 - Every claim on a project page must match that project's own README. Do not invent numbers.
 - Adding a project: follow `docs/adding-a-project.md`.
 - Before you push, run `python3 .github/scripts/check-site.py`. CI runs it too.

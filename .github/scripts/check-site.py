@@ -4,7 +4,7 @@
 - Every relative href and src in every HTML page points at a file that exists.
 - Every project in assets/js/projects.js has projects/<slug>/index.html and its image.
 - Every project page in projects/ has an entry in projects.js.
-- No page loads a script, style, font or image from another server.
+- Pages can load the self-hosted Umami script. Other scripts, styles, fonts and images stay on the site.
 - No {{PLACEHOLDER}} from the template is left in a published page.
 
 Exits 1 and prints each problem when something is wrong.
@@ -58,7 +58,10 @@ for page in pages():
         if ref.startswith(('mailto:', 'tel:', 'data:', '#')):
             continue
         if re.match(r'^[a-z]+://', ref) or ref.startswith('//'):
-            # Links to other sites are fine. Loading a resource from another site is not.
+            # Umami is hosted on a separate server that the site owner runs.
+            if (tag, key, ref) == ('script', 'src', 'https://umami.geiser.cloud/script.js'):
+                continue
+            # Links to other sites are fine. Keep resources on this site.
             loads = tag in ('script', 'img', 'source', 'iframe') or (tag == 'link' and rel_attr != 'canonical')
             if loads and 'owndata.club/assets/brand/og-' not in ref:
                 problems.append(f'{rel}: loads a resource from another server: {ref}')

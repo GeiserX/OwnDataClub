@@ -22,7 +22,7 @@ reviews:
       instructions: |
         Every claim about a project must match that project's own README.
         Links and asset paths must stay relative, so the site works under github.io/OwnDataClub/ and at the root of owndata.club.
-        Nothing may load from another server: no CDN, web font service or analytics.
+        The self-hosted Umami tracker is the only external script. Keep all other scripts, styles, fonts and images on the site.
     - path: "assets/js/projects.js"
       instructions: |
         Each entry needs a matching projects/<slug>/index.html and an image that exists.
